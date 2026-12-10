@@ -1,0 +1,4 @@
+results/phase5/deterministic/verified-image.elf
+results/phase7/capture.ps1
+results/phase7/corrected/capture-injected.ps1
+results/phase7/corrected/resource-pass.ps1

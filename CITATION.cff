@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and its archived experimental release when using these results."
+title: "Implementation and Experimental Evaluation of Mixed Periodic and Aperiodic Real-Time Scheduling on ARM Cortex-M4"
+type: software
+authors:
+  - given-names: "Md. Saidur"
+    family-names: Rahman
+    affiliation: Iowa State University
+repository-code: https://github.com/saidur-rahman-shaown/stm32-realtime-scheduler

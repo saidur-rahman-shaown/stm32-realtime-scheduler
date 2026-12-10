@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="33" font-size="22" font-family="sans-serif">Run p99 response us</text>
+<text x="24" y="58" font-size="13" font-family="sans-serif">Phase 8C preliminary · point labels show independent runs</text>
+<path d="M88,86 V405 H655" fill="none" stroke="#465565"/>
+<text x="12" y="76" font-size="13" font-family="sans-serif">ms</text>
+<text x="270" y="465" font-size="13" font-family="sans-serif">Nominal aperiodic offered load (%)</text>
+<path d="M88,405.0 H655" stroke="#dce3e8"/>
+<text x="13" y="409.0" font-size="13" font-family="sans-serif">0</text>
+<path d="M88,325.25 H655" stroke="#dce3e8"/>
+<text x="13" y="329.25" font-size="13" font-family="sans-serif">203</text>
+<path d="M88,245.5 H655" stroke="#dce3e8"/>
+<text x="13" y="249.5" font-size="13" font-family="sans-serif">406</text>
+<path d="M88,165.75000000000003 H655" stroke="#dce3e8"/>
+<text x="13" y="169.75000000000003" font-size="13" font-family="sans-serif">609</text>
+<path d="M88,86.0 H655" stroke="#dce3e8"/>
+<text x="13" y="90.0" font-size="13" font-family="sans-serif">812</text>
+<text x="78.0" y="425" font-size="13" font-family="sans-serif">5</text>
+<text x="115.8" y="425" font-size="13" font-family="sans-serif">10</text>
+<text x="191.4" y="425" font-size="13" font-family="sans-serif">20</text>
+<text x="229.2" y="425" font-size="13" font-family="sans-serif">25</text>
+<text x="342.6" y="425" font-size="13" font-family="sans-serif">40</text>
+<text x="418.2" y="425" font-size="13" font-family="sans-serif">50</text>
+<text x="544.1999999999998" y="425" font-size="13" font-family="sans-serif">66.6667</text>
+<text x="645.0" y="425" font-size="13" font-family="sans-serif">80</text>
+<circle cx="680" cy="96" r="4" fill="#306998"/>
+<text x="691" y="100" font-size="11" font-family="sans-serif">bg · 1000 ms</text>
+<circle cx="680" cy="119" r="4" fill="#ad541f"/>
+<text x="691" y="123" font-size="11" font-family="sans-serif">ssa · 1000 ms</text>
+<circle cx="680" cy="142" r="4" fill="#157566"/>
+<text x="691" y="146" font-size="11" font-family="sans-serif">ssb · 1000 ms</text>
+<circle cx="680" cy="165" r="4" fill="#75498d"/>
+<text x="691" y="169" font-size="11" font-family="sans-serif">bg · 250 ms</text>
+<circle cx="680" cy="188" r="4" fill="#66633d"/>
+<text x="691" y="192" font-size="11" font-family="sans-serif">ssa · 250 ms</text>
+<circle cx="680" cy="211" r="4" fill="#277890"/>
+<text x="691" y="215" font-size="11" font-family="sans-serif">ssb · 250 ms</text>
+<circle cx="680" cy="234" r="4" fill="#982f50"/>
+<text x="691" y="238" font-size="11" font-family="sans-serif">bg · 500 ms</text>
+<circle cx="680" cy="257" r="4" fill="#515a70"/>
+<text x="691" y="261" font-size="11" font-family="sans-serif">ssa · 500 ms</text>
+<circle cx="680" cy="280" r="4" fill="#306998"/>
+<text x="691" y="284" font-size="11" font-family="sans-serif">ssb · 500 ms</text>
+<circle cx="201.4" cy="400.25796110516774" r="5" fill="#306998" stroke="white"/>
+<text x="208.4" y="394.25796110516774" font-size="10" font-family="sans-serif">10</text>
+<circle cx="201.4" cy="297.70817919149863" r="5" fill="#ad541f" stroke="white"/>
+<text x="208.4" y="291.70817919149863" font-size="10" font-family="sans-serif">10</text>
+<circle cx="201.4" cy="402.7206796069891" r="5" fill="#157566" stroke="white"/>
+<text x="208.4" y="396.7206796069891" font-size="10" font-family="sans-serif">10</text>
+<circle cx="125.8" cy="400.259139251477" r="5" fill="#306998" stroke="white"/>
+<text x="132.8" y="394.259139251477" font-size="10" font-family="sans-serif">10</text>
+<circle cx="125.8" cy="400.38284461395085" r="5" fill="#ad541f" stroke="white"/>
+<text x="132.8" y="394.38284461395085" font-size="10" font-family="sans-serif">10</text>
+<circle cx="125.8" cy="403.74684504236774" r="5" fill="#157566" stroke="white"/>
+<text x="132.8" y="397.74684504236774" font-size="10" font-family="sans-serif">10</text>
+<circle cx="655.0" cy="383.51807291211423" r="5" fill="#75498d" stroke="white"/>
+<text x="662.0" y="377.51807291211423" font-size="10" font-family="sans-serif">10</text>
+<circle cx="655.0" cy="86.0" r="5" fill="#66633d" stroke="white"/>
+<text x="662.0" y="80.0" font-size="10" font-family="sans-serif">10</text>
+<circle cx="655.0" cy="152.50871545119804" r="5" fill="#277890" stroke="white"/>
+<text x="662.0" y="146.50871545119804" font-size="10" font-family="sans-serif">10</text>
+<circle cx="554.1999999999998" cy="393.5814059705057" r="5" fill="#982f50" stroke="white"/>
+<text x="561.1999999999998" y="387.5814059705057" font-size="10" font-family="sans-serif">10</text>
+<circle cx="554.1999999999998" cy="86.09700071279696" r="5" fill="#515a70" stroke="white"/>
+<text x="561.1999999999998" y="80.09700071279696" font-size="10" font-family="sans-serif">10</text>
+<circle cx="554.1999999999998" cy="152.23263649939122" r="5" fill="#306998" stroke="white"/>
+<text x="561.1999999999998" y="146.23263649939122" font-size="10" font-family="sans-serif">10</text>
+<circle cx="428.2" cy="400.2485359346935" r="5" fill="#982f50" stroke="white"/>
+<text x="435.2" y="394.2485359346935" font-size="10" font-family="sans-serif">10</text>
+<circle cx="428.2" cy="86.35540746996469" r="5" fill="#515a70" stroke="white"/>
+<text x="435.2" y="80.35540746996469" font-size="10" font-family="sans-serif">10</text>
+<circle cx="428.2" cy="152.86176662854413" r="5" fill="#306998" stroke="white"/>
+<text x="435.2" y="146.86176662854413" font-size="10" font-family="sans-serif">10</text>
+<circle cx="88.0" cy="400.2587465360406" r="5" fill="#306998" stroke="white"/>
+<text x="95.0" y="394.2587465360406" font-size="10" font-family="sans-serif">10</text>
+<circle cx="88.0" cy="400.5242221710639" r="5" fill="#ad541f" stroke="white"/>
+<text x="95.0" y="394.5242221710639" font-size="10" font-family="sans-serif">10</text>
+<circle cx="88.0" cy="403.74684504236774" r="5" fill="#157566" stroke="white"/>
+<text x="95.0" y="397.74684504236774" font-size="10" font-family="sans-serif">10</text>
+<circle cx="352.6" cy="400.2544266662399" r="5" fill="#982f50" stroke="white"/>
+<text x="359.6" y="394.2544266662399" font-size="10" font-family="sans-serif">10</text>
+<circle cx="352.6" cy="111.59051598376448" r="5" fill="#515a70" stroke="white"/>
+<text x="359.6" y="105.59051598376448" font-size="10" font-family="sans-serif">10</text>
+<circle cx="352.6" cy="210.31721312383587" r="5" fill="#306998" stroke="white"/>
+<text x="359.6" y="204.31721312383587" font-size="10" font-family="sans-serif">10</text>
+<circle cx="239.2" cy="400.25521209711275" r="5" fill="#982f50" stroke="white"/>
+<text x="246.2" y="394.25521209711275" font-size="10" font-family="sans-serif">10</text>
+<circle cx="239.2" cy="291.53744153895207" r="5" fill="#515a70" stroke="white"/>
+<text x="246.2" y="285.53744153895207" font-size="10" font-family="sans-serif">10</text>
+<circle cx="239.2" cy="354.40057959381653" r="5" fill="#306998" stroke="white"/>
+<text x="246.2" y="348.40057959381653" font-size="10" font-family="sans-serif">10</text>
+</svg>

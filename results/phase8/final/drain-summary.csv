@@ -1,0 +1,551 @@
+sequence,family,identifier,point,policy,repetition,seed,window_us,additional_completed,remaining_unfinished,cancelled,drain_us,timeout,timeout_evidence
+1,A,A-40000-ssa,A-40000,sporadic,1,324508639,1000000,0,0,0,527,0,server terminal record
+2,A,A-40000-ssa,A-40000,sporadic,2,324508639,1000000,0,0,0,527,0,server terminal record
+3,A,A-40000-ssa,A-40000,sporadic,3,324508639,1000000,0,0,0,527,0,server terminal record
+4,A,A-40000-ssa,A-40000,sporadic,4,324508639,1000000,0,0,0,527,0,server terminal record
+5,A,A-40000-ssa,A-40000,sporadic,5,324508639,1000000,0,0,0,527,0,server terminal record
+6,A,A-40000-ssa,A-40000,sporadic,6,324508639,1000000,0,0,0,527,0,server terminal record
+7,A,A-40000-ssa,A-40000,sporadic,7,324508639,1000000,0,0,0,527,0,server terminal record
+8,A,A-40000-ssa,A-40000,sporadic,8,324508639,1000000,0,0,0,527,0,server terminal record
+9,A,A-40000-ssa,A-40000,sporadic,9,324508639,1000000,0,0,0,527,0,server terminal record
+10,A,A-40000-ssa,A-40000,sporadic,10,324508639,1000000,0,0,0,527,0,server terminal record
+11,A,A-40000-bg,A-40000,background,1,324508639,1000000,0,0,0,624,False,background report before drain boundary
+12,A,A-40000-bg,A-40000,background,2,324508639,1000000,0,0,0,624,False,background report before drain boundary
+13,A,A-40000-bg,A-40000,background,3,324508639,1000000,0,0,0,624,False,background report before drain boundary
+14,A,A-40000-bg,A-40000,background,4,324508639,1000000,0,0,0,624,False,background report before drain boundary
+15,A,A-40000-bg,A-40000,background,5,324508639,1000000,0,0,0,624,False,background report before drain boundary
+16,A,A-40000-bg,A-40000,background,6,324508639,1000000,0,0,0,624,False,background report before drain boundary
+17,A,A-40000-bg,A-40000,background,7,324508639,1000000,0,0,0,624,False,background report before drain boundary
+18,A,A-40000-bg,A-40000,background,8,324508639,1000000,0,0,0,624,False,background report before drain boundary
+19,A,A-40000-bg,A-40000,background,9,324508639,1000000,0,0,0,624,False,background report before drain boundary
+20,A,A-40000-bg,A-40000,background,10,324508639,1000000,0,0,0,624,False,background report before drain boundary
+21,A,A-40000-ssb,A-40000,sporadic,1,324508639,1000000,0,0,0,526,0,server terminal record
+22,A,A-40000-ssb,A-40000,sporadic,2,324508639,1000000,0,0,0,526,0,server terminal record
+23,A,A-40000-ssb,A-40000,sporadic,3,324508639,1000000,0,0,0,526,0,server terminal record
+24,A,A-40000-ssb,A-40000,sporadic,4,324508639,1000000,0,0,0,526,0,server terminal record
+25,A,A-40000-ssb,A-40000,sporadic,5,324508639,1000000,0,0,0,526,0,server terminal record
+26,A,A-40000-ssb,A-40000,sporadic,6,324508639,1000000,0,0,0,526,0,server terminal record
+27,A,A-40000-ssb,A-40000,sporadic,7,324508639,1000000,0,0,0,526,0,server terminal record
+28,A,A-40000-ssb,A-40000,sporadic,8,324508639,1000000,0,0,0,526,0,server terminal record
+29,A,A-40000-ssb,A-40000,sporadic,9,324508639,1000000,0,0,0,526,0,server terminal record
+30,A,A-40000-ssb,A-40000,sporadic,10,324508639,1000000,0,0,0,526,0,server terminal record
+31,A,A-20000-ssb,A-20000,sporadic,1,324508639,1000000,0,0,0,527,0,server terminal record
+32,A,A-20000-ssb,A-20000,sporadic,2,324508639,1000000,0,0,0,527,0,server terminal record
+33,A,A-20000-ssb,A-20000,sporadic,3,324508639,1000000,0,0,0,527,0,server terminal record
+34,A,A-20000-ssb,A-20000,sporadic,4,324508639,1000000,0,0,0,527,0,server terminal record
+35,A,A-20000-ssb,A-20000,sporadic,5,324508639,1000000,0,0,0,527,0,server terminal record
+36,A,A-20000-ssb,A-20000,sporadic,6,324508639,1000000,0,0,0,527,0,server terminal record
+37,A,A-20000-ssb,A-20000,sporadic,7,324508639,1000000,0,0,0,527,0,server terminal record
+38,A,A-20000-ssb,A-20000,sporadic,8,324508639,1000000,0,0,0,527,0,server terminal record
+39,A,A-20000-ssb,A-20000,sporadic,9,324508639,1000000,0,0,0,527,0,server terminal record
+40,A,A-20000-ssb,A-20000,sporadic,10,324508639,1000000,0,0,0,527,0,server terminal record
+41,A,A-20000-bg,A-20000,background,1,324508639,1000000,0,0,0,624,False,background report before drain boundary
+42,A,A-20000-bg,A-20000,background,2,324508639,1000000,0,0,0,624,False,background report before drain boundary
+43,A,A-20000-bg,A-20000,background,3,324508639,1000000,0,0,0,624,False,background report before drain boundary
+44,A,A-20000-bg,A-20000,background,4,324508639,1000000,0,0,0,624,False,background report before drain boundary
+45,A,A-20000-bg,A-20000,background,5,324508639,1000000,0,0,0,624,False,background report before drain boundary
+46,A,A-20000-bg,A-20000,background,6,324508639,1000000,0,0,0,624,False,background report before drain boundary
+47,A,A-20000-bg,A-20000,background,7,324508639,1000000,0,0,0,624,False,background report before drain boundary
+48,A,A-20000-bg,A-20000,background,8,324508639,1000000,0,0,0,624,False,background report before drain boundary
+49,A,A-20000-bg,A-20000,background,9,324508639,1000000,0,0,0,624,False,background report before drain boundary
+50,A,A-20000-bg,A-20000,background,10,324508639,1000000,0,0,0,624,False,background report before drain boundary
+51,A,A-20000-ssa,A-20000,sporadic,1,324508639,1000000,0,0,0,527,0,server terminal record
+52,A,A-20000-ssa,A-20000,sporadic,2,324508639,1000000,0,0,0,527,0,server terminal record
+53,A,A-20000-ssa,A-20000,sporadic,3,324508639,1000000,0,0,0,527,0,server terminal record
+54,A,A-20000-ssa,A-20000,sporadic,4,324508639,1000000,0,0,0,527,0,server terminal record
+55,A,A-20000-ssa,A-20000,sporadic,5,324508639,1000000,0,0,0,527,0,server terminal record
+56,A,A-20000-ssa,A-20000,sporadic,6,324508639,1000000,0,0,0,527,0,server terminal record
+57,A,A-20000-ssa,A-20000,sporadic,7,324508639,1000000,0,0,0,527,0,server terminal record
+58,A,A-20000-ssa,A-20000,sporadic,8,324508639,1000000,0,0,0,527,0,server terminal record
+59,A,A-20000-ssa,A-20000,sporadic,9,324508639,1000000,0,0,0,527,0,server terminal record
+60,A,A-20000-ssa,A-20000,sporadic,10,324508639,1000000,0,0,0,527,0,server terminal record
+61,A,A-10000-ssb,A-10000,sporadic,1,324508639,1000000,0,0,0,527,0,server terminal record
+62,A,A-10000-ssb,A-10000,sporadic,2,324508639,1000000,0,0,0,527,0,server terminal record
+63,A,A-10000-ssb,A-10000,sporadic,3,324508639,1000000,0,0,0,527,0,server terminal record
+64,A,A-10000-ssb,A-10000,sporadic,4,324508639,1000000,0,0,0,527,0,server terminal record
+65,A,A-10000-ssb,A-10000,sporadic,5,324508639,1000000,0,0,0,527,0,server terminal record
+66,A,A-10000-ssb,A-10000,sporadic,6,324508639,1000000,0,0,0,527,0,server terminal record
+67,A,A-10000-ssb,A-10000,sporadic,7,324508639,1000000,0,0,0,527,0,server terminal record
+68,A,A-10000-ssb,A-10000,sporadic,8,324508639,1000000,0,0,0,527,0,server terminal record
+69,A,A-10000-ssb,A-10000,sporadic,9,324508639,1000000,0,0,0,527,0,server terminal record
+70,A,A-10000-ssb,A-10000,sporadic,10,324508639,1000000,0,0,0,527,0,server terminal record
+71,A,A-10000-bg,A-10000,background,1,324508639,1000000,0,0,0,624,False,background report before drain boundary
+72,A,A-10000-bg,A-10000,background,2,324508639,1000000,0,0,0,624,False,background report before drain boundary
+73,A,A-10000-bg,A-10000,background,3,324508639,1000000,0,0,0,624,False,background report before drain boundary
+74,A,A-10000-bg,A-10000,background,4,324508639,1000000,0,0,0,624,False,background report before drain boundary
+75,A,A-10000-bg,A-10000,background,5,324508639,1000000,0,0,0,624,False,background report before drain boundary
+76,A,A-10000-bg,A-10000,background,6,324508639,1000000,0,0,0,624,False,background report before drain boundary
+77,A,A-10000-bg,A-10000,background,7,324508639,1000000,0,0,0,624,False,background report before drain boundary
+78,A,A-10000-bg,A-10000,background,8,324508639,1000000,0,0,0,624,False,background report before drain boundary
+79,A,A-10000-bg,A-10000,background,9,324508639,1000000,0,0,0,624,False,background report before drain boundary
+80,A,A-10000-bg,A-10000,background,10,324508639,1000000,0,0,0,624,False,background report before drain boundary
+81,A,A-10000-ssa,A-10000,sporadic,1,324508639,1000000,22,0,0,270527,0,server terminal record
+82,A,A-10000-ssa,A-10000,sporadic,2,324508639,1000000,22,0,0,270527,0,server terminal record
+83,A,A-10000-ssa,A-10000,sporadic,3,324508639,1000000,22,0,0,270527,0,server terminal record
+84,A,A-10000-ssa,A-10000,sporadic,4,324508639,1000000,22,0,0,270527,0,server terminal record
+85,A,A-10000-ssa,A-10000,sporadic,5,324508639,1000000,22,0,0,270527,0,server terminal record
+86,A,A-10000-ssa,A-10000,sporadic,6,324508639,1000000,22,0,0,270527,0,server terminal record
+87,A,A-10000-ssa,A-10000,sporadic,7,324508639,1000000,22,0,0,270527,0,server terminal record
+88,A,A-10000-ssa,A-10000,sporadic,8,324508639,1000000,22,0,0,270527,0,server terminal record
+89,A,A-10000-ssa,A-10000,sporadic,9,324508639,1000000,22,0,0,270527,0,server terminal record
+90,A,A-10000-ssa,A-10000,sporadic,10,324508639,1000000,22,0,0,270527,0,server terminal record
+91,A,A-8000-bg,A-8000,background,1,324508639,500000,0,0,0,711,False,background report before drain boundary
+92,A,A-8000-bg,A-8000,background,2,324508639,500000,0,0,0,711,False,background report before drain boundary
+93,A,A-8000-bg,A-8000,background,3,324508639,500000,0,0,0,711,False,background report before drain boundary
+94,A,A-8000-bg,A-8000,background,4,324508639,500000,0,0,0,711,False,background report before drain boundary
+95,A,A-8000-bg,A-8000,background,5,324508639,500000,0,0,0,711,False,background report before drain boundary
+96,A,A-8000-bg,A-8000,background,6,324508639,500000,0,0,0,711,False,background report before drain boundary
+97,A,A-8000-bg,A-8000,background,7,324508639,500000,0,0,0,711,False,background report before drain boundary
+98,A,A-8000-bg,A-8000,background,8,324508639,500000,0,0,0,711,False,background report before drain boundary
+99,A,A-8000-bg,A-8000,background,9,324508639,500000,0,0,0,711,False,background report before drain boundary
+100,A,A-8000-bg,A-8000,background,10,324508639,500000,0,0,0,711,False,background report before drain boundary
+101,A,A-8000-ssa,A-8000,sporadic,1,324508639,500000,23,0,0,284946,0,server terminal record
+102,A,A-8000-ssa,A-8000,sporadic,2,324508639,500000,23,0,0,284946,0,server terminal record
+103,A,A-8000-ssa,A-8000,sporadic,3,324508639,500000,23,0,0,284946,0,server terminal record
+104,A,A-8000-ssa,A-8000,sporadic,4,324508639,500000,23,0,0,284946,0,server terminal record
+105,A,A-8000-ssa,A-8000,sporadic,5,324508639,500000,23,0,0,284946,0,server terminal record
+106,A,A-8000-ssa,A-8000,sporadic,6,324508639,500000,23,0,0,284946,0,server terminal record
+107,A,A-8000-ssa,A-8000,sporadic,7,324508639,500000,23,0,0,284946,0,server terminal record
+108,A,A-8000-ssa,A-8000,sporadic,8,324508639,500000,23,0,0,284946,0,server terminal record
+109,A,A-8000-ssa,A-8000,sporadic,9,324508639,500000,23,0,0,284946,0,server terminal record
+110,A,A-8000-ssa,A-8000,sporadic,10,324508639,500000,23,0,0,284946,0,server terminal record
+111,A,A-8000-ssb,A-8000,sporadic,1,324508639,500000,13,0,0,124872,0,server terminal record
+112,A,A-8000-ssb,A-8000,sporadic,2,324508639,500000,13,0,0,124872,0,server terminal record
+113,A,A-8000-ssb,A-8000,sporadic,3,324508639,500000,13,0,0,124872,0,server terminal record
+114,A,A-8000-ssb,A-8000,sporadic,4,324508639,500000,13,0,0,124872,0,server terminal record
+115,A,A-8000-ssb,A-8000,sporadic,5,324508639,500000,13,0,0,124872,0,server terminal record
+116,A,A-8000-ssb,A-8000,sporadic,6,324508639,500000,13,0,0,124872,0,server terminal record
+117,A,A-8000-ssb,A-8000,sporadic,7,324508639,500000,13,0,0,124872,0,server terminal record
+118,A,A-8000-ssb,A-8000,sporadic,8,324508639,500000,13,0,0,124872,0,server terminal record
+119,A,A-8000-ssb,A-8000,sporadic,9,324508639,500000,13,0,0,124872,0,server terminal record
+120,A,A-8000-ssb,A-8000,sporadic,10,324508639,500000,13,0,0,124872,0,server terminal record
+121,A,A-5000-bg,A-5000,background,1,324508639,500000,0,0,0,711,False,background report before drain boundary
+122,A,A-5000-bg,A-5000,background,2,324508639,500000,0,0,0,711,False,background report before drain boundary
+123,A,A-5000-bg,A-5000,background,3,324508639,500000,0,0,0,711,False,background report before drain boundary
+124,A,A-5000-bg,A-5000,background,4,324508639,500000,0,0,0,711,False,background report before drain boundary
+125,A,A-5000-bg,A-5000,background,5,324508639,500000,0,0,0,711,False,background report before drain boundary
+126,A,A-5000-bg,A-5000,background,6,324508639,500000,0,0,0,711,False,background report before drain boundary
+127,A,A-5000-bg,A-5000,background,7,324508639,500000,0,0,0,711,False,background report before drain boundary
+128,A,A-5000-bg,A-5000,background,8,324508639,500000,0,0,0,711,False,background report before drain boundary
+129,A,A-5000-bg,A-5000,background,9,324508639,500000,0,0,0,711,False,background report before drain boundary
+130,A,A-5000-bg,A-5000,background,10,324508639,500000,0,0,0,711,False,background report before drain boundary
+131,A,A-5000-ssb,A-5000,sporadic,1,324508639,500000,50,0,0,495794,0,server terminal record
+132,A,A-5000-ssb,A-5000,sporadic,2,324508639,500000,50,0,0,495794,0,server terminal record
+133,A,A-5000-ssb,A-5000,sporadic,3,324508639,500000,50,0,0,495794,0,server terminal record
+134,A,A-5000-ssb,A-5000,sporadic,4,324508639,500000,50,0,0,495794,0,server terminal record
+135,A,A-5000-ssb,A-5000,sporadic,5,324508639,500000,50,0,0,495794,0,server terminal record
+136,A,A-5000-ssb,A-5000,sporadic,6,324508639,500000,50,0,0,495794,0,server terminal record
+137,A,A-5000-ssb,A-5000,sporadic,7,324508639,500000,50,0,0,495794,0,server terminal record
+138,A,A-5000-ssb,A-5000,sporadic,8,324508639,500000,50,0,0,495794,0,server terminal record
+139,A,A-5000-ssb,A-5000,sporadic,9,324508639,500000,50,0,0,495794,0,server terminal record
+140,A,A-5000-ssb,A-5000,sporadic,10,324508639,500000,50,0,0,495794,0,server terminal record
+141,A,A-5000-ssa,A-5000,sporadic,1,324508639,500000,60,0,0,747812,0,server terminal record
+142,A,A-5000-ssa,A-5000,sporadic,2,324508639,500000,60,0,0,747812,0,server terminal record
+143,A,A-5000-ssa,A-5000,sporadic,3,324508639,500000,60,0,0,747812,0,server terminal record
+144,A,A-5000-ssa,A-5000,sporadic,4,324508639,500000,60,0,0,747812,0,server terminal record
+145,A,A-5000-ssa,A-5000,sporadic,5,324508639,500000,60,0,0,747812,0,server terminal record
+146,A,A-5000-ssa,A-5000,sporadic,6,324508639,500000,60,0,0,747812,0,server terminal record
+147,A,A-5000-ssa,A-5000,sporadic,7,324508639,500000,60,0,0,747812,0,server terminal record
+148,A,A-5000-ssa,A-5000,sporadic,8,324508639,500000,60,0,0,747812,0,server terminal record
+149,A,A-5000-ssa,A-5000,sporadic,9,324508639,500000,60,0,0,747812,0,server terminal record
+150,A,A-5000-ssa,A-5000,sporadic,10,324508639,500000,60,0,0,747812,0,server terminal record
+151,A,A-4000-bg,A-4000,background,1,324508639,500000,0,0,0,711,False,background report before drain boundary
+152,A,A-4000-bg,A-4000,background,2,324508639,500000,0,0,0,711,False,background report before drain boundary
+153,A,A-4000-bg,A-4000,background,3,324508639,500000,0,0,0,711,False,background report before drain boundary
+154,A,A-4000-bg,A-4000,background,4,324508639,500000,0,0,0,711,False,background report before drain boundary
+155,A,A-4000-bg,A-4000,background,5,324508639,500000,0,0,0,711,False,background report before drain boundary
+156,A,A-4000-bg,A-4000,background,6,324508639,500000,0,0,0,711,False,background report before drain boundary
+157,A,A-4000-bg,A-4000,background,7,324508639,500000,0,0,0,711,False,background report before drain boundary
+158,A,A-4000-bg,A-4000,background,8,324508639,500000,0,0,0,711,False,background report before drain boundary
+159,A,A-4000-bg,A-4000,background,9,324508639,500000,0,0,0,711,False,background report before drain boundary
+160,A,A-4000-bg,A-4000,background,10,324508639,500000,0,0,0,711,False,background report before drain boundary
+161,A,A-4000-ssa,A-4000,sporadic,1,324508639,500000,64,0,0,796726,0,server terminal record
+162,A,A-4000-ssa,A-4000,sporadic,2,324508639,500000,64,0,0,796726,0,server terminal record
+163,A,A-4000-ssa,A-4000,sporadic,3,324508639,500000,64,0,0,796726,0,server terminal record
+164,A,A-4000-ssa,A-4000,sporadic,4,324508639,500000,64,0,0,796726,0,server terminal record
+165,A,A-4000-ssa,A-4000,sporadic,5,324508639,500000,64,0,0,796726,0,server terminal record
+166,A,A-4000-ssa,A-4000,sporadic,6,324508639,500000,64,0,0,796726,0,server terminal record
+167,A,A-4000-ssa,A-4000,sporadic,7,324508639,500000,64,0,0,796726,0,server terminal record
+168,A,A-4000-ssa,A-4000,sporadic,8,324508639,500000,64,0,0,796726,0,server terminal record
+169,A,A-4000-ssa,A-4000,sporadic,9,324508639,500000,64,0,0,796726,0,server terminal record
+170,A,A-4000-ssa,A-4000,sporadic,10,324508639,500000,64,0,0,796726,0,server terminal record
+171,A,A-4000-ssb,A-4000,sporadic,1,324508639,500000,64,0,0,636142,0,server terminal record
+172,A,A-4000-ssb,A-4000,sporadic,2,324508639,500000,64,0,0,636142,0,server terminal record
+173,A,A-4000-ssb,A-4000,sporadic,3,324508639,500000,64,0,0,636142,0,server terminal record
+174,A,A-4000-ssb,A-4000,sporadic,4,324508639,500000,64,0,0,636142,0,server terminal record
+175,A,A-4000-ssb,A-4000,sporadic,5,324508639,500000,64,0,0,636142,0,server terminal record
+176,A,A-4000-ssb,A-4000,sporadic,6,324508639,500000,64,0,0,636142,0,server terminal record
+177,A,A-4000-ssb,A-4000,sporadic,7,324508639,500000,64,0,0,636142,0,server terminal record
+178,A,A-4000-ssb,A-4000,sporadic,8,324508639,500000,64,0,0,636142,0,server terminal record
+179,A,A-4000-ssb,A-4000,sporadic,9,324508639,500000,64,0,0,636142,0,server terminal record
+180,A,A-4000-ssb,A-4000,sporadic,10,324508639,500000,64,0,0,636142,0,server terminal record
+181,A,A-3000-bg,A-3000,background,1,324508639,500000,7,0,0,13421,False,background report before drain boundary
+182,A,A-3000-bg,A-3000,background,2,324508639,500000,7,0,0,13421,False,background report before drain boundary
+183,A,A-3000-bg,A-3000,background,3,324508639,500000,7,0,0,13421,False,background report before drain boundary
+184,A,A-3000-bg,A-3000,background,4,324508639,500000,7,0,0,13421,False,background report before drain boundary
+185,A,A-3000-bg,A-3000,background,5,324508639,500000,7,0,0,13421,False,background report before drain boundary
+186,A,A-3000-bg,A-3000,background,6,324508639,500000,7,0,0,13421,False,background report before drain boundary
+187,A,A-3000-bg,A-3000,background,7,324508639,500000,7,0,0,13421,False,background report before drain boundary
+188,A,A-3000-bg,A-3000,background,8,324508639,500000,7,0,0,13421,False,background report before drain boundary
+189,A,A-3000-bg,A-3000,background,9,324508639,500000,7,0,0,13421,False,background report before drain boundary
+190,A,A-3000-bg,A-3000,background,10,324508639,500000,7,0,0,13421,False,background report before drain boundary
+191,A,A-3000-ssb,A-3000,sporadic,1,324508639,500000,64,0,0,636130,0,server terminal record
+192,A,A-3000-ssb,A-3000,sporadic,2,324508639,500000,64,0,0,636130,0,server terminal record
+193,A,A-3000-ssb,A-3000,sporadic,3,324508639,500000,64,0,0,636130,0,server terminal record
+194,A,A-3000-ssb,A-3000,sporadic,4,324508639,500000,64,0,0,636130,0,server terminal record
+195,A,A-3000-ssb,A-3000,sporadic,5,324508639,500000,64,0,0,636130,0,server terminal record
+196,A,A-3000-ssb,A-3000,sporadic,6,324508639,500000,64,0,0,636130,0,server terminal record
+197,A,A-3000-ssb,A-3000,sporadic,7,324508639,500000,64,0,0,636130,0,server terminal record
+198,A,A-3000-ssb,A-3000,sporadic,8,324508639,500000,64,0,0,636130,0,server terminal record
+199,A,A-3000-ssb,A-3000,sporadic,9,324508639,500000,64,0,0,636130,0,server terminal record
+200,A,A-3000-ssb,A-3000,sporadic,10,324508639,500000,64,0,0,636130,0,server terminal record
+201,A,A-3000-ssa,A-3000,sporadic,1,324508639,500000,64,0,0,797614,0,server terminal record
+202,A,A-3000-ssa,A-3000,sporadic,2,324508639,500000,64,0,0,797614,0,server terminal record
+203,A,A-3000-ssa,A-3000,sporadic,3,324508639,500000,64,0,0,797614,0,server terminal record
+204,A,A-3000-ssa,A-3000,sporadic,4,324508639,500000,64,0,0,797614,0,server terminal record
+205,A,A-3000-ssa,A-3000,sporadic,5,324508639,500000,64,0,0,797614,0,server terminal record
+206,A,A-3000-ssa,A-3000,sporadic,6,324508639,500000,64,0,0,797614,0,server terminal record
+207,A,A-3000-ssa,A-3000,sporadic,7,324508639,500000,64,0,0,797614,0,server terminal record
+208,A,A-3000-ssa,A-3000,sporadic,8,324508639,500000,64,0,0,797614,0,server terminal record
+209,A,A-3000-ssa,A-3000,sporadic,9,324508639,500000,64,0,0,797614,0,server terminal record
+210,A,A-3000-ssa,A-3000,sporadic,10,324508639,500000,64,0,0,797614,0,server terminal record
+211,A,A-2500-ssa,A-2500,sporadic,1,324508639,250000,64,0,0,796613,0,server terminal record
+212,A,A-2500-ssa,A-2500,sporadic,2,324508639,250000,64,0,0,796613,0,server terminal record
+213,A,A-2500-ssa,A-2500,sporadic,3,324508639,250000,64,0,0,796613,0,server terminal record
+214,A,A-2500-ssa,A-2500,sporadic,4,324508639,250000,64,0,0,796613,0,server terminal record
+215,A,A-2500-ssa,A-2500,sporadic,5,324508639,250000,64,0,0,796613,0,server terminal record
+216,A,A-2500-ssa,A-2500,sporadic,6,324508639,250000,64,0,0,796613,0,server terminal record
+217,A,A-2500-ssa,A-2500,sporadic,7,324508639,250000,64,0,0,796613,0,server terminal record
+218,A,A-2500-ssa,A-2500,sporadic,8,324508639,250000,64,0,0,796613,0,server terminal record
+219,A,A-2500-ssa,A-2500,sporadic,9,324508639,250000,64,0,0,796613,0,server terminal record
+220,A,A-2500-ssa,A-2500,sporadic,10,324508639,250000,64,0,0,796613,0,server terminal record
+221,A,A-2500-bg,A-2500,background,1,324508639,250000,21,0,0,41388,False,background report before drain boundary
+222,A,A-2500-bg,A-2500,background,2,324508639,250000,21,0,0,41388,False,background report before drain boundary
+223,A,A-2500-bg,A-2500,background,3,324508639,250000,21,0,0,41388,False,background report before drain boundary
+224,A,A-2500-bg,A-2500,background,4,324508639,250000,21,0,0,41388,False,background report before drain boundary
+225,A,A-2500-bg,A-2500,background,5,324508639,250000,21,0,0,41388,False,background report before drain boundary
+226,A,A-2500-bg,A-2500,background,6,324508639,250000,21,0,0,41388,False,background report before drain boundary
+227,A,A-2500-bg,A-2500,background,7,324508639,250000,21,0,0,41388,False,background report before drain boundary
+228,A,A-2500-bg,A-2500,background,8,324508639,250000,21,0,0,41388,False,background report before drain boundary
+229,A,A-2500-bg,A-2500,background,9,324508639,250000,21,0,0,41388,False,background report before drain boundary
+230,A,A-2500-bg,A-2500,background,10,324508639,250000,21,0,0,41388,False,background report before drain boundary
+231,A,A-2500-ssb,A-2500,sporadic,1,324508639,250000,64,0,0,635475,0,server terminal record
+232,A,A-2500-ssb,A-2500,sporadic,2,324508639,250000,64,0,0,635475,0,server terminal record
+233,A,A-2500-ssb,A-2500,sporadic,3,324508639,250000,64,0,0,635475,0,server terminal record
+234,A,A-2500-ssb,A-2500,sporadic,4,324508639,250000,64,0,0,635475,0,server terminal record
+235,A,A-2500-ssb,A-2500,sporadic,5,324508639,250000,64,0,0,635475,0,server terminal record
+236,A,A-2500-ssb,A-2500,sporadic,6,324508639,250000,64,0,0,635475,0,server terminal record
+237,A,A-2500-ssb,A-2500,sporadic,7,324508639,250000,64,0,0,635475,0,server terminal record
+238,A,A-2500-ssb,A-2500,sporadic,8,324508639,250000,64,0,0,635475,0,server terminal record
+239,A,A-2500-ssb,A-2500,sporadic,9,324508639,250000,64,0,0,635475,0,server terminal record
+240,A,A-2500-ssb,A-2500,sporadic,10,324508639,250000,64,0,0,635475,0,server terminal record
+241,B,B-1-bg,B-1,background,1,324508639,1000000,0,0,0,971,False,background report before drain boundary
+242,B,B-1-bg,B-1,background,2,324508639,1000000,0,0,0,971,False,background report before drain boundary
+243,B,B-1-bg,B-1,background,3,324508639,1000000,0,0,0,971,False,background report before drain boundary
+244,B,B-1-bg,B-1,background,4,324508639,1000000,0,0,0,971,False,background report before drain boundary
+245,B,B-1-bg,B-1,background,5,324508639,1000000,0,0,0,971,False,background report before drain boundary
+246,B,B-1-bg,B-1,background,6,324508639,1000000,0,0,0,971,False,background report before drain boundary
+247,B,B-1-bg,B-1,background,7,324508639,1000000,0,0,0,971,False,background report before drain boundary
+248,B,B-1-bg,B-1,background,8,324508639,1000000,0,0,0,971,False,background report before drain boundary
+249,B,B-1-bg,B-1,background,9,324508639,1000000,0,0,0,971,False,background report before drain boundary
+250,B,B-1-bg,B-1,background,10,324508639,1000000,0,0,0,971,False,background report before drain boundary
+251,B,B-1-ssb,B-1,sporadic,1,324508639,1000000,0,0,0,874,0,server terminal record
+252,B,B-1-ssb,B-1,sporadic,2,324508639,1000000,0,0,0,874,0,server terminal record
+253,B,B-1-ssb,B-1,sporadic,3,324508639,1000000,0,0,0,874,0,server terminal record
+254,B,B-1-ssb,B-1,sporadic,4,324508639,1000000,0,0,0,874,0,server terminal record
+255,B,B-1-ssb,B-1,sporadic,5,324508639,1000000,0,0,0,874,0,server terminal record
+256,B,B-1-ssb,B-1,sporadic,6,324508639,1000000,0,0,0,874,0,server terminal record
+257,B,B-1-ssb,B-1,sporadic,7,324508639,1000000,0,0,0,874,0,server terminal record
+258,B,B-1-ssb,B-1,sporadic,8,324508639,1000000,0,0,0,874,0,server terminal record
+259,B,B-1-ssb,B-1,sporadic,9,324508639,1000000,0,0,0,874,0,server terminal record
+260,B,B-1-ssb,B-1,sporadic,10,324508639,1000000,0,0,0,874,0,server terminal record
+261,B,B-1-ssa,B-1,sporadic,1,324508639,1000000,22,0,0,270100,0,server terminal record
+262,B,B-1-ssa,B-1,sporadic,2,324508639,1000000,22,0,0,270100,0,server terminal record
+263,B,B-1-ssa,B-1,sporadic,3,324508639,1000000,22,0,0,270100,0,server terminal record
+264,B,B-1-ssa,B-1,sporadic,4,324508639,1000000,22,0,0,270100,0,server terminal record
+265,B,B-1-ssa,B-1,sporadic,5,324508639,1000000,22,0,0,270100,0,server terminal record
+266,B,B-1-ssa,B-1,sporadic,6,324508639,1000000,22,0,0,270100,0,server terminal record
+267,B,B-1-ssa,B-1,sporadic,7,324508639,1000000,22,0,0,270100,0,server terminal record
+268,B,B-1-ssa,B-1,sporadic,8,324508639,1000000,22,0,0,270100,0,server terminal record
+269,B,B-1-ssa,B-1,sporadic,9,324508639,1000000,22,0,0,270100,0,server terminal record
+270,B,B-1-ssa,B-1,sporadic,10,324508639,1000000,22,0,0,270100,0,server terminal record
+271,B,B-2-bg,B-2,background,1,324508639,1000000,0,0,0,972,False,background report before drain boundary
+272,B,B-2-bg,B-2,background,2,324508639,1000000,0,0,0,972,False,background report before drain boundary
+273,B,B-2-bg,B-2,background,3,324508639,1000000,0,0,0,972,False,background report before drain boundary
+274,B,B-2-bg,B-2,background,4,324508639,1000000,0,0,0,972,False,background report before drain boundary
+275,B,B-2-bg,B-2,background,5,324508639,1000000,0,0,0,972,False,background report before drain boundary
+276,B,B-2-bg,B-2,background,6,324508639,1000000,0,0,0,972,False,background report before drain boundary
+277,B,B-2-bg,B-2,background,7,324508639,1000000,0,0,0,972,False,background report before drain boundary
+278,B,B-2-bg,B-2,background,8,324508639,1000000,0,0,0,972,False,background report before drain boundary
+279,B,B-2-bg,B-2,background,9,324508639,1000000,0,0,0,972,False,background report before drain boundary
+280,B,B-2-bg,B-2,background,10,324508639,1000000,0,0,0,972,False,background report before drain boundary
+281,B,B-2-ssa,B-2,sporadic,1,324508639,1000000,22,0,0,274874,0,server terminal record
+282,B,B-2-ssa,B-2,sporadic,2,324508639,1000000,22,0,0,274874,0,server terminal record
+283,B,B-2-ssa,B-2,sporadic,3,324508639,1000000,22,0,0,274874,0,server terminal record
+284,B,B-2-ssa,B-2,sporadic,4,324508639,1000000,22,0,0,274874,0,server terminal record
+285,B,B-2-ssa,B-2,sporadic,5,324508639,1000000,22,0,0,274874,0,server terminal record
+286,B,B-2-ssa,B-2,sporadic,6,324508639,1000000,22,0,0,274874,0,server terminal record
+287,B,B-2-ssa,B-2,sporadic,7,324508639,1000000,22,0,0,274874,0,server terminal record
+288,B,B-2-ssa,B-2,sporadic,8,324508639,1000000,22,0,0,274874,0,server terminal record
+289,B,B-2-ssa,B-2,sporadic,9,324508639,1000000,22,0,0,274874,0,server terminal record
+290,B,B-2-ssa,B-2,sporadic,10,324508639,1000000,22,0,0,274874,0,server terminal record
+291,B,B-2-ssb,B-2,sporadic,1,324508639,1000000,0,0,0,874,0,server terminal record
+292,B,B-2-ssb,B-2,sporadic,2,324508639,1000000,0,0,0,874,0,server terminal record
+293,B,B-2-ssb,B-2,sporadic,3,324508639,1000000,0,0,0,874,0,server terminal record
+294,B,B-2-ssb,B-2,sporadic,4,324508639,1000000,0,0,0,874,0,server terminal record
+295,B,B-2-ssb,B-2,sporadic,5,324508639,1000000,0,0,0,874,0,server terminal record
+296,B,B-2-ssb,B-2,sporadic,6,324508639,1000000,0,0,0,874,0,server terminal record
+297,B,B-2-ssb,B-2,sporadic,7,324508639,1000000,0,0,0,874,0,server terminal record
+298,B,B-2-ssb,B-2,sporadic,8,324508639,1000000,0,0,0,874,0,server terminal record
+299,B,B-2-ssb,B-2,sporadic,9,324508639,1000000,0,0,0,874,0,server terminal record
+300,B,B-2-ssb,B-2,sporadic,10,324508639,1000000,0,0,0,874,0,server terminal record
+301,B,B-3-ssa,B-3,sporadic,1,324508639,1000000,22,0,0,270337,0,server terminal record
+302,B,B-3-ssa,B-3,sporadic,2,324508639,1000000,22,0,0,270337,0,server terminal record
+303,B,B-3-ssa,B-3,sporadic,3,324508639,1000000,22,0,0,270337,0,server terminal record
+304,B,B-3-ssa,B-3,sporadic,4,324508639,1000000,22,0,0,270337,0,server terminal record
+305,B,B-3-ssa,B-3,sporadic,5,324508639,1000000,22,0,0,270337,0,server terminal record
+306,B,B-3-ssa,B-3,sporadic,6,324508639,1000000,22,0,0,270337,0,server terminal record
+307,B,B-3-ssa,B-3,sporadic,7,324508639,1000000,22,0,0,270337,0,server terminal record
+308,B,B-3-ssa,B-3,sporadic,8,324508639,1000000,22,0,0,270337,0,server terminal record
+309,B,B-3-ssa,B-3,sporadic,9,324508639,1000000,22,0,0,270337,0,server terminal record
+310,B,B-3-ssa,B-3,sporadic,10,324508639,1000000,22,0,0,270337,0,server terminal record
+311,B,B-3-bg,B-3,background,1,324508639,1000000,0,0,0,971,False,background report before drain boundary
+312,B,B-3-bg,B-3,background,2,324508639,1000000,0,0,0,971,False,background report before drain boundary
+313,B,B-3-bg,B-3,background,3,324508639,1000000,0,0,0,971,False,background report before drain boundary
+314,B,B-3-bg,B-3,background,4,324508639,1000000,0,0,0,971,False,background report before drain boundary
+315,B,B-3-bg,B-3,background,5,324508639,1000000,0,0,0,971,False,background report before drain boundary
+316,B,B-3-bg,B-3,background,6,324508639,1000000,0,0,0,971,False,background report before drain boundary
+317,B,B-3-bg,B-3,background,7,324508639,1000000,0,0,0,971,False,background report before drain boundary
+318,B,B-3-bg,B-3,background,8,324508639,1000000,0,0,0,971,False,background report before drain boundary
+319,B,B-3-bg,B-3,background,9,324508639,1000000,0,0,0,971,False,background report before drain boundary
+320,B,B-3-bg,B-3,background,10,324508639,1000000,0,0,0,971,False,background report before drain boundary
+321,B,B-3-ssb,B-3,sporadic,1,324508639,1000000,0,0,0,874,0,server terminal record
+322,B,B-3-ssb,B-3,sporadic,2,324508639,1000000,0,0,0,874,0,server terminal record
+323,B,B-3-ssb,B-3,sporadic,3,324508639,1000000,0,0,0,874,0,server terminal record
+324,B,B-3-ssb,B-3,sporadic,4,324508639,1000000,0,0,0,874,0,server terminal record
+325,B,B-3-ssb,B-3,sporadic,5,324508639,1000000,0,0,0,874,0,server terminal record
+326,B,B-3-ssb,B-3,sporadic,6,324508639,1000000,0,0,0,874,0,server terminal record
+327,B,B-3-ssb,B-3,sporadic,7,324508639,1000000,0,0,0,874,0,server terminal record
+328,B,B-3-ssb,B-3,sporadic,8,324508639,1000000,0,0,0,874,0,server terminal record
+329,B,B-3-ssb,B-3,sporadic,9,324508639,1000000,0,0,0,874,0,server terminal record
+330,B,B-3-ssb,B-3,sporadic,10,324508639,1000000,0,0,0,874,0,server terminal record
+331,B,B-4-ssb,B-4,sporadic,1,324508639,1000000,0,0,0,875,0,server terminal record
+332,B,B-4-ssb,B-4,sporadic,2,324508639,1000000,0,0,0,875,0,server terminal record
+333,B,B-4-ssb,B-4,sporadic,3,324508639,1000000,0,0,0,875,0,server terminal record
+334,B,B-4-ssb,B-4,sporadic,4,324508639,1000000,0,0,0,875,0,server terminal record
+335,B,B-4-ssb,B-4,sporadic,5,324508639,1000000,0,0,0,875,0,server terminal record
+336,B,B-4-ssb,B-4,sporadic,6,324508639,1000000,0,0,0,875,0,server terminal record
+337,B,B-4-ssb,B-4,sporadic,7,324508639,1000000,0,0,0,875,0,server terminal record
+338,B,B-4-ssb,B-4,sporadic,8,324508639,1000000,0,0,0,875,0,server terminal record
+339,B,B-4-ssb,B-4,sporadic,9,324508639,1000000,0,0,0,875,0,server terminal record
+340,B,B-4-ssb,B-4,sporadic,10,324508639,1000000,0,0,0,875,0,server terminal record
+341,B,B-4-bg,B-4,background,1,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+342,B,B-4-bg,B-4,background,2,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+343,B,B-4-bg,B-4,background,3,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+344,B,B-4-bg,B-4,background,4,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+345,B,B-4-bg,B-4,background,5,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+346,B,B-4-bg,B-4,background,6,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+347,B,B-4-bg,B-4,background,7,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+348,B,B-4-bg,B-4,background,8,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+349,B,B-4-bg,B-4,background,9,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+350,B,B-4-bg,B-4,background,10,324508639,1000000,28,0,0,55178,False,background report before drain boundary
+351,B,B-4-ssa,B-4,sporadic,1,324508639,1000000,22,0,0,275874,0,server terminal record
+352,B,B-4-ssa,B-4,sporadic,2,324508639,1000000,22,0,0,275874,0,server terminal record
+353,B,B-4-ssa,B-4,sporadic,3,324508639,1000000,22,0,0,275874,0,server terminal record
+354,B,B-4-ssa,B-4,sporadic,4,324508639,1000000,22,0,0,275874,0,server terminal record
+355,B,B-4-ssa,B-4,sporadic,5,324508639,1000000,22,0,0,275874,0,server terminal record
+356,B,B-4-ssa,B-4,sporadic,6,324508639,1000000,22,0,0,275874,0,server terminal record
+357,B,B-4-ssa,B-4,sporadic,7,324508639,1000000,22,0,0,275874,0,server terminal record
+358,B,B-4-ssa,B-4,sporadic,8,324508639,1000000,22,0,0,275874,0,server terminal record
+359,B,B-4-ssa,B-4,sporadic,9,324508639,1000000,22,0,0,275874,0,server terminal record
+360,B,B-4-ssa,B-4,sporadic,10,324508639,1000000,22,0,0,275874,0,server terminal record
+361,B,B-5-bg,B-5,background,1,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+362,B,B-5-bg,B-5,background,2,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+363,B,B-5-bg,B-5,background,3,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+364,B,B-5-bg,B-5,background,4,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+365,B,B-5-bg,B-5,background,5,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+366,B,B-5-bg,B-5,background,6,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+367,B,B-5-bg,B-5,background,7,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+368,B,B-5-bg,B-5,background,8,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+369,B,B-5-bg,B-5,background,9,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+370,B,B-5-bg,B-5,background,10,324508639,1000000,64,0,0,127271,False,background report before drain boundary
+371,B,B-5-ssb,B-5,sporadic,1,324508639,1000000,0,0,0,874,0,server terminal record
+372,B,B-5-ssb,B-5,sporadic,2,324508639,1000000,0,0,0,874,0,server terminal record
+373,B,B-5-ssb,B-5,sporadic,3,324508639,1000000,0,0,0,874,0,server terminal record
+374,B,B-5-ssb,B-5,sporadic,4,324508639,1000000,0,0,0,874,0,server terminal record
+375,B,B-5-ssb,B-5,sporadic,5,324508639,1000000,0,0,0,874,0,server terminal record
+376,B,B-5-ssb,B-5,sporadic,6,324508639,1000000,0,0,0,874,0,server terminal record
+377,B,B-5-ssb,B-5,sporadic,7,324508639,1000000,0,0,0,874,0,server terminal record
+378,B,B-5-ssb,B-5,sporadic,8,324508639,1000000,0,0,0,874,0,server terminal record
+379,B,B-5-ssb,B-5,sporadic,9,324508639,1000000,0,0,0,874,0,server terminal record
+380,B,B-5-ssb,B-5,sporadic,10,324508639,1000000,0,0,0,874,0,server terminal record
+381,B,B-5-ssa,B-5,sporadic,1,324508639,1000000,23,0,0,277874,0,server terminal record
+382,B,B-5-ssa,B-5,sporadic,2,324508639,1000000,23,0,0,277874,0,server terminal record
+383,B,B-5-ssa,B-5,sporadic,3,324508639,1000000,23,0,0,277874,0,server terminal record
+384,B,B-5-ssa,B-5,sporadic,4,324508639,1000000,23,0,0,277874,0,server terminal record
+385,B,B-5-ssa,B-5,sporadic,5,324508639,1000000,23,0,0,277874,0,server terminal record
+386,B,B-5-ssa,B-5,sporadic,6,324508639,1000000,23,0,0,277874,0,server terminal record
+387,B,B-5-ssa,B-5,sporadic,7,324508639,1000000,23,0,0,277874,0,server terminal record
+388,B,B-5-ssa,B-5,sporadic,8,324508639,1000000,23,0,0,277874,0,server terminal record
+389,B,B-5-ssa,B-5,sporadic,9,324508639,1000000,23,0,0,277874,0,server terminal record
+390,B,B-5-ssa,B-5,sporadic,10,324508639,1000000,23,0,0,277874,0,server terminal record
+391,C,C-deterministic-bg,C-deterministic,background,1,324508639,1000000,0,0,0,929,False,background report before drain boundary
+392,C,C-deterministic-bg,C-deterministic,background,2,324508639,1000000,0,0,0,929,False,background report before drain boundary
+393,C,C-deterministic-bg,C-deterministic,background,3,324508639,1000000,0,0,0,929,False,background report before drain boundary
+394,C,C-deterministic-bg,C-deterministic,background,4,324508639,1000000,0,0,0,929,False,background report before drain boundary
+395,C,C-deterministic-bg,C-deterministic,background,5,324508639,1000000,0,0,0,929,False,background report before drain boundary
+396,C,C-deterministic-bg,C-deterministic,background,6,324508639,1000000,0,0,0,929,False,background report before drain boundary
+397,C,C-deterministic-bg,C-deterministic,background,7,324508639,1000000,0,0,0,929,False,background report before drain boundary
+398,C,C-deterministic-bg,C-deterministic,background,8,324508639,1000000,0,0,0,929,False,background report before drain boundary
+399,C,C-deterministic-bg,C-deterministic,background,9,324508639,1000000,0,0,0,929,False,background report before drain boundary
+400,C,C-deterministic-bg,C-deterministic,background,10,324508639,1000000,0,0,0,929,False,background report before drain boundary
+401,C,C-deterministic-ssa,C-deterministic,sporadic,1,324508639,1000000,22,0,0,270104,0,server terminal record
+402,C,C-deterministic-ssa,C-deterministic,sporadic,2,324508639,1000000,22,0,0,270104,0,server terminal record
+403,C,C-deterministic-ssa,C-deterministic,sporadic,3,324508639,1000000,22,0,0,270104,0,server terminal record
+404,C,C-deterministic-ssa,C-deterministic,sporadic,4,324508639,1000000,22,0,0,270104,0,server terminal record
+405,C,C-deterministic-ssa,C-deterministic,sporadic,5,324508639,1000000,22,0,0,270104,0,server terminal record
+406,C,C-deterministic-ssa,C-deterministic,sporadic,6,324508639,1000000,22,0,0,270104,0,server terminal record
+407,C,C-deterministic-ssa,C-deterministic,sporadic,7,324508639,1000000,22,0,0,270104,0,server terminal record
+408,C,C-deterministic-ssa,C-deterministic,sporadic,8,324508639,1000000,22,0,0,270104,0,server terminal record
+409,C,C-deterministic-ssa,C-deterministic,sporadic,9,324508639,1000000,22,0,0,270104,0,server terminal record
+410,C,C-deterministic-ssa,C-deterministic,sporadic,10,324508639,1000000,22,0,0,270104,0,server terminal record
+411,C,C-deterministic-ssb,C-deterministic,sporadic,1,324508639,1000000,0,0,0,832,0,server terminal record
+412,C,C-deterministic-ssb,C-deterministic,sporadic,2,324508639,1000000,0,0,0,832,0,server terminal record
+413,C,C-deterministic-ssb,C-deterministic,sporadic,3,324508639,1000000,0,0,0,832,0,server terminal record
+414,C,C-deterministic-ssb,C-deterministic,sporadic,4,324508639,1000000,0,0,0,832,0,server terminal record
+415,C,C-deterministic-ssb,C-deterministic,sporadic,5,324508639,1000000,0,0,0,832,0,server terminal record
+416,C,C-deterministic-ssb,C-deterministic,sporadic,6,324508639,1000000,0,0,0,832,0,server terminal record
+417,C,C-deterministic-ssb,C-deterministic,sporadic,7,324508639,1000000,0,0,0,832,0,server terminal record
+418,C,C-deterministic-ssb,C-deterministic,sporadic,8,324508639,1000000,0,0,0,832,0,server terminal record
+419,C,C-deterministic-ssb,C-deterministic,sporadic,9,324508639,1000000,0,0,0,832,0,server terminal record
+420,C,C-deterministic-ssb,C-deterministic,sporadic,10,324508639,1000000,0,0,0,832,0,server terminal record
+421,C,C-poisson-ssa,C-poisson,sporadic,1,324508639,500000,20,0,0,242354,0,server terminal record
+422,C,C-poisson-ssb,C-poisson,sporadic,1,324508639,500000,9,0,0,84618,0,server terminal record
+423,C,C-poisson-bg,C-poisson,background,1,324508639,500000,0,0,0,451,False,background report before drain boundary
+424,C,C-poisson-bg,C-poisson,background,2,324508640,500000,1,0,0,1050,False,background report before drain boundary
+425,C,C-poisson-ssa,C-poisson,sporadic,2,324508640,500000,6,0,0,64352,0,server terminal record
+426,C,C-poisson-ssb,C-poisson,sporadic,2,324508640,500000,1,0,0,2237,0,server terminal record
+427,C,C-poisson-bg,C-poisson,background,3,324508641,500000,0,0,0,450,False,background report before drain boundary
+428,C,C-poisson-ssa,C-poisson,sporadic,3,324508641,500000,6,0,0,63352,0,server terminal record
+429,C,C-poisson-ssb,C-poisson,sporadic,3,324508641,500000,3,0,0,22353,0,server terminal record
+430,C,C-poisson-ssb,C-poisson,sporadic,4,324508642,500000,2,0,0,13455,0,server terminal record
+431,C,C-poisson-bg,C-poisson,background,4,324508642,500000,0,0,0,450,False,background report before drain boundary
+432,C,C-poisson-ssa,C-poisson,sporadic,4,324508642,500000,4,0,0,42446,0,server terminal record
+433,C,C-poisson-ssb,C-poisson,sporadic,5,324508643,500000,0,0,0,353,0,server terminal record
+434,C,C-poisson-ssa,C-poisson,sporadic,5,324508643,500000,2,0,0,23352,0,server terminal record
+435,C,C-poisson-bg,C-poisson,background,5,324508643,500000,0,0,0,449,False,background report before drain boundary
+436,C,C-poisson-ssa,C-poisson,sporadic,6,324508644,500000,14,0,0,172353,0,server terminal record
+437,C,C-poisson-ssb,C-poisson,sporadic,6,324508644,500000,10,0,0,91571,0,server terminal record
+438,C,C-poisson-bg,C-poisson,background,6,324508644,500000,0,0,0,450,False,background report before drain boundary
+439,C,C-poisson-bg,C-poisson,background,7,324508645,500000,0,0,0,451,False,background report before drain boundary
+440,C,C-poisson-ssb,C-poisson,sporadic,7,324508645,500000,7,0,0,67767,0,server terminal record
+441,C,C-poisson-ssa,C-poisson,sporadic,7,324508645,500000,16,0,0,197612,0,server terminal record
+442,C,C-poisson-ssb,C-poisson,sporadic,8,324508646,500000,8,0,0,79956,0,server terminal record
+443,C,C-poisson-ssa,C-poisson,sporadic,8,324508646,500000,14,0,0,174353,0,server terminal record
+444,C,C-poisson-bg,C-poisson,background,8,324508646,500000,3,0,0,4782,False,background report before drain boundary
+445,C,C-poisson-ssb,C-poisson,sporadic,9,324508647,500000,13,0,0,124834,0,server terminal record
+446,C,C-poisson-bg,C-poisson,background,9,324508647,500000,0,0,0,450,False,background report before drain boundary
+447,C,C-poisson-ssa,C-poisson,sporadic,9,324508647,500000,23,0,0,285354,0,server terminal record
+448,C,C-poisson-bg,C-poisson,background,10,324508648,500000,1,0,0,1690,False,background report before drain boundary
+449,C,C-poisson-ssb,C-poisson,sporadic,10,324508648,500000,7,0,0,64307,0,server terminal record
+450,C,C-poisson-ssa,C-poisson,sporadic,10,324508648,500000,16,0,0,195602,0,server terminal record
+451,C,C-burst-ssb,C-burst,sporadic,1,324508639,1000000,0,0,0,527,0,server terminal record
+452,C,C-burst-ssb,C-burst,sporadic,2,324508639,1000000,0,0,0,527,0,server terminal record
+453,C,C-burst-ssb,C-burst,sporadic,3,324508639,1000000,0,0,0,527,0,server terminal record
+454,C,C-burst-ssb,C-burst,sporadic,4,324508639,1000000,0,0,0,527,0,server terminal record
+455,C,C-burst-ssb,C-burst,sporadic,5,324508639,1000000,0,0,0,527,0,server terminal record
+456,C,C-burst-ssb,C-burst,sporadic,6,324508639,1000000,0,0,0,527,0,server terminal record
+457,C,C-burst-ssb,C-burst,sporadic,7,324508639,1000000,0,0,0,527,0,server terminal record
+458,C,C-burst-ssb,C-burst,sporadic,8,324508639,1000000,0,0,0,527,0,server terminal record
+459,C,C-burst-ssb,C-burst,sporadic,9,324508639,1000000,0,0,0,527,0,server terminal record
+460,C,C-burst-ssb,C-burst,sporadic,10,324508639,1000000,0,0,0,527,0,server terminal record
+461,C,C-burst-bg,C-burst,background,1,324508639,1000000,0,0,0,624,False,background report before drain boundary
+462,C,C-burst-bg,C-burst,background,2,324508639,1000000,0,0,0,624,False,background report before drain boundary
+463,C,C-burst-bg,C-burst,background,3,324508639,1000000,0,0,0,624,False,background report before drain boundary
+464,C,C-burst-bg,C-burst,background,4,324508639,1000000,0,0,0,624,False,background report before drain boundary
+465,C,C-burst-bg,C-burst,background,5,324508639,1000000,0,0,0,624,False,background report before drain boundary
+466,C,C-burst-bg,C-burst,background,6,324508639,1000000,0,0,0,624,False,background report before drain boundary
+467,C,C-burst-bg,C-burst,background,7,324508639,1000000,0,0,0,624,False,background report before drain boundary
+468,C,C-burst-bg,C-burst,background,8,324508639,1000000,0,0,0,624,False,background report before drain boundary
+469,C,C-burst-bg,C-burst,background,9,324508639,1000000,0,0,0,624,False,background report before drain boundary
+470,C,C-burst-bg,C-burst,background,10,324508639,1000000,0,0,0,624,False,background report before drain boundary
+471,C,C-burst-ssa,C-burst,sporadic,1,324508639,1000000,20,0,0,246760,0,server terminal record
+472,C,C-burst-ssa,C-burst,sporadic,2,324508639,1000000,20,0,0,246760,0,server terminal record
+473,C,C-burst-ssa,C-burst,sporadic,3,324508639,1000000,20,0,0,246760,0,server terminal record
+474,C,C-burst-ssa,C-burst,sporadic,4,324508639,1000000,20,0,0,246760,0,server terminal record
+475,C,C-burst-ssa,C-burst,sporadic,5,324508639,1000000,20,0,0,246760,0,server terminal record
+476,C,C-burst-ssa,C-burst,sporadic,6,324508639,1000000,20,0,0,246760,0,server terminal record
+477,C,C-burst-ssa,C-burst,sporadic,7,324508639,1000000,20,0,0,246760,0,server terminal record
+478,C,C-burst-ssa,C-burst,sporadic,8,324508639,1000000,20,0,0,246760,0,server terminal record
+479,C,C-burst-ssa,C-burst,sporadic,9,324508639,1000000,20,0,0,246760,0,server terminal record
+480,C,C-burst-ssa,C-burst,sporadic,10,324508639,1000000,20,0,0,246760,0,server terminal record
+481,D,D-1000,D-1000,sporadic,1,324508639,1000000,33,31,0,1000960,1,server terminal record
+482,D,D-1000,D-1000,sporadic,2,324508639,1000000,33,31,0,1000960,1,server terminal record
+483,D,D-1000,D-1000,sporadic,3,324508639,1000000,33,31,0,1000960,1,server terminal record
+484,D,D-1000,D-1000,sporadic,4,324508639,1000000,33,31,0,1000960,1,server terminal record
+485,D,D-1000,D-1000,sporadic,5,324508639,1000000,33,31,0,1000960,1,server terminal record
+486,D,D-1000,D-1000,sporadic,6,324508639,1000000,33,31,0,1000960,1,server terminal record
+487,D,D-1000,D-1000,sporadic,7,324508639,1000000,33,31,0,1000960,1,server terminal record
+488,D,D-1000,D-1000,sporadic,8,324508639,1000000,33,31,0,1000960,1,server terminal record
+489,D,D-1000,D-1000,sporadic,9,324508639,1000000,33,31,0,1000960,1,server terminal record
+490,D,D-1000,D-1000,sporadic,10,324508639,1000000,33,31,0,1000960,1,server terminal record
+491,D,D-1500,D-1500,sporadic,1,324508639,1000000,46,0,0,827396,0,server terminal record
+492,D,D-1500,D-1500,sporadic,2,324508639,1000000,46,0,0,827396,0,server terminal record
+493,D,D-1500,D-1500,sporadic,3,324508639,1000000,46,0,0,827396,0,server terminal record
+494,D,D-1500,D-1500,sporadic,4,324508639,1000000,46,0,0,827396,0,server terminal record
+495,D,D-1500,D-1500,sporadic,5,324508639,1000000,46,0,0,827396,0,server terminal record
+496,D,D-1500,D-1500,sporadic,6,324508639,1000000,46,0,0,827396,0,server terminal record
+497,D,D-1500,D-1500,sporadic,7,324508639,1000000,46,0,0,827396,0,server terminal record
+498,D,D-1500,D-1500,sporadic,8,324508639,1000000,46,0,0,827396,0,server terminal record
+499,D,D-1500,D-1500,sporadic,9,324508639,1000000,46,0,0,827396,0,server terminal record
+500,D,D-1500,D-1500,sporadic,10,324508639,1000000,46,0,0,827396,0,server terminal record
+501,D,D-2000,D-2000,sporadic,1,324508639,1000000,22,0,0,272961,0,server terminal record
+502,D,D-2000,D-2000,sporadic,2,324508639,1000000,22,0,0,272961,0,server terminal record
+503,D,D-2000,D-2000,sporadic,3,324508639,1000000,22,0,0,272961,0,server terminal record
+504,D,D-2000,D-2000,sporadic,4,324508639,1000000,22,0,0,272961,0,server terminal record
+505,D,D-2000,D-2000,sporadic,5,324508639,1000000,22,0,0,272961,0,server terminal record
+506,D,D-2000,D-2000,sporadic,6,324508639,1000000,22,0,0,272961,0,server terminal record
+507,D,D-2000,D-2000,sporadic,7,324508639,1000000,22,0,0,272961,0,server terminal record
+508,D,D-2000,D-2000,sporadic,8,324508639,1000000,22,0,0,272961,0,server terminal record
+509,D,D-2000,D-2000,sporadic,9,324508639,1000000,22,0,0,272961,0,server terminal record
+510,D,D-2000,D-2000,sporadic,10,324508639,1000000,22,0,0,272961,0,server terminal record
+511,D,D-2250,D-2250,sporadic,1,324508639,1000000,10,0,0,106960,0,server terminal record
+512,D,D-2250,D-2250,sporadic,2,324508639,1000000,10,0,0,106960,0,server terminal record
+513,D,D-2250,D-2250,sporadic,3,324508639,1000000,10,0,0,106960,0,server terminal record
+514,D,D-2250,D-2250,sporadic,4,324508639,1000000,10,0,0,106960,0,server terminal record
+515,D,D-2250,D-2250,sporadic,5,324508639,1000000,10,0,0,106960,0,server terminal record
+516,D,D-2250,D-2250,sporadic,6,324508639,1000000,10,0,0,106960,0,server terminal record
+517,D,D-2250,D-2250,sporadic,7,324508639,1000000,10,0,0,106960,0,server terminal record
+518,D,D-2250,D-2250,sporadic,8,324508639,1000000,10,0,0,106960,0,server terminal record
+519,D,D-2250,D-2250,sporadic,9,324508639,1000000,10,0,0,106960,0,server terminal record
+520,D,D-2250,D-2250,sporadic,10,324508639,1000000,10,0,0,106960,0,server terminal record
+521,D,D-2500,D-2500,sporadic,1,324508639,1000000,0,0,0,961,0,server terminal record
+522,D,D-2500,D-2500,sporadic,2,324508639,1000000,0,0,0,961,0,server terminal record
+523,D,D-2500,D-2500,sporadic,3,324508639,1000000,0,0,0,961,0,server terminal record
+524,D,D-2500,D-2500,sporadic,4,324508639,1000000,0,0,0,961,0,server terminal record
+525,D,D-2500,D-2500,sporadic,5,324508639,1000000,0,0,0,961,0,server terminal record
+526,D,D-2500,D-2500,sporadic,6,324508639,1000000,0,0,0,961,0,server terminal record
+527,D,D-2500,D-2500,sporadic,7,324508639,1000000,0,0,0,961,0,server terminal record
+528,D,D-2500,D-2500,sporadic,8,324508639,1000000,0,0,0,961,0,server terminal record
+529,D,D-2500,D-2500,sporadic,9,324508639,1000000,0,0,0,961,0,server terminal record
+530,D,D-2500,D-2500,sporadic,10,324508639,1000000,0,0,0,961,0,server terminal record
+531,D,D-3000,D-3000,sporadic,1,324508639,1000000,0,0,0,961,0,server terminal record
+532,D,D-3000,D-3000,sporadic,2,324508639,1000000,0,0,0,961,0,server terminal record
+533,D,D-3000,D-3000,sporadic,3,324508639,1000000,0,0,0,961,0,server terminal record
+534,D,D-3000,D-3000,sporadic,4,324508639,1000000,0,0,0,961,0,server terminal record
+535,D,D-3000,D-3000,sporadic,5,324508639,1000000,0,0,0,961,0,server terminal record
+536,D,D-3000,D-3000,sporadic,6,324508639,1000000,0,0,0,961,0,server terminal record
+537,D,D-3000,D-3000,sporadic,7,324508639,1000000,0,0,0,961,0,server terminal record
+538,D,D-3000,D-3000,sporadic,8,324508639,1000000,0,0,0,961,0,server terminal record
+539,D,D-3000,D-3000,sporadic,9,324508639,1000000,0,0,0,961,0,server terminal record
+540,D,D-3000,D-3000,sporadic,10,324508639,1000000,0,0,0,961,0,server terminal record
+541,D,D-4000,D-4000,sporadic,1,324508639,1000000,0,0,0,961,0,server terminal record
+542,D,D-4000,D-4000,sporadic,2,324508639,1000000,0,0,0,961,0,server terminal record
+543,D,D-4000,D-4000,sporadic,3,324508639,1000000,0,0,0,961,0,server terminal record
+544,D,D-4000,D-4000,sporadic,4,324508639,1000000,0,0,0,961,0,server terminal record
+545,D,D-4000,D-4000,sporadic,5,324508639,1000000,0,0,0,961,0,server terminal record
+546,D,D-4000,D-4000,sporadic,6,324508639,1000000,0,0,0,961,0,server terminal record
+547,D,D-4000,D-4000,sporadic,7,324508639,1000000,0,0,0,961,0,server terminal record
+548,D,D-4000,D-4000,sporadic,8,324508639,1000000,0,0,0,961,0,server terminal record
+549,D,D-4000,D-4000,sporadic,9,324508639,1000000,0,0,0,961,0,server terminal record
+550,D,D-4000,D-4000,sporadic,10,324508639,1000000,0,0,0,961,0,server terminal record

@@ -1,0 +1,43 @@
+{
+  "source_tree_sha256": "e3aabb3e6a870595cafacb9db1a8d0123e41fe191342f65aaf7b9ca38bb51564",
+  "git": {
+    "commit": null,
+    "status": "No Git metadata available; frozen by content hashes."
+  },
+  "created_at": "2026-12-09T14:23:08-0600",
+  "start_unix_s": 1796847788.7480361,
+  "planned_configurations": 55,
+  "planned_captures": 550,
+  "poisson_seeds": [
+    324508639,
+    324508640,
+    324508641,
+    324508642,
+    324508643,
+    324508644,
+    324508645,
+    324508646,
+    324508647,
+    324508648
+  ],
+  "ordering_seed": "0x8c2026",
+  "ordering": "Familiar fixed point order, randomized policy grouping; Poisson policies interleaved within each seed",
+  "compiler": "arm-none-eabi-gcc (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "cmake": "cmake version 4.2.3\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+  "ninja": "1.13.2",
+  "programmer": "-------------------------------------------------------------------\n                       STM32CubeProgrammer v2.24.0                  \n      -------------------------------------------------------------------\n\nSTM32CubeProgrammer version: 2.24.0",
+  "python": "3.13.3",
+  "decoder_sha256": {
+    "decode_background.py": "6a31f66c6a911da6af427e219cdf3ef9433236a657cfaf1e715ef98bd8f5e046",
+    "decode_rms.py": "3f3dd223c2863939b953ea7395c923e944f8121bb84f2969586bd4aa5f5fbfdc",
+    "sporadic_audit_v2.py": "4d1d8d4c8414f6141cc1e616934f0b0358afba49a5546c5eb0ef9646dd8d8e9f"
+  },
+  "freertos": "V10.3.1; exact configuration archived",
+  "clock": "HSE bypass from 8 MHz MCO; PLL 4/180/2; SYSCLK 180 MHz nominal; TIM2 1 MHz",
+  "guard_cycles": 32768,
+  "minimum_grant_cycles": 98304,
+  "calibration": "Existing isolated integer fixed-iteration boot calibration, DWT, 32 final samples, 0.5% mean tolerance",
+  "board": "NUCLEO-F446RE",
+  "probe": "REDACTED-STLINK",
+  "uart": "COM_PORT 115200 8N1"
+}

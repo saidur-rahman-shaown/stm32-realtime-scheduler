@@ -1,0 +1,137 @@
+[
+  {
+    "policy": "bg",
+    "repeat": 1,
+    "reference": [
+      100,
+      5740,
+      12075
+    ],
+    "observed": [
+      100,
+      5740.31,
+      12075.0
+    ],
+    "passed": true
+  },
+  {
+    "policy": "bg",
+    "repeat": 2,
+    "reference": [
+      100,
+      5740,
+      12075
+    ],
+    "observed": [
+      100,
+      5740.31,
+      12075.0
+    ],
+    "passed": true
+  },
+  {
+    "policy": "bg",
+    "repeat": 3,
+    "reference": [
+      100,
+      5740,
+      12075
+    ],
+    "observed": [
+      100,
+      5740.31,
+      12075.0
+    ],
+    "passed": true
+  },
+  {
+    "policy": "ssa",
+    "repeat": 1,
+    "reference": [
+      78,
+      143320,
+      273198
+    ],
+    "observed": [
+      78,
+      143322.68,
+      273205.0
+    ],
+    "passed": true
+  },
+  {
+    "policy": "ssa",
+    "repeat": 2,
+    "reference": [
+      78,
+      143320,
+      273198
+    ],
+    "observed": [
+      78,
+      143322.68,
+      273205.0
+    ],
+    "passed": true
+  },
+  {
+    "policy": "ssa",
+    "repeat": 3,
+    "reference": [
+      78,
+      143320,
+      273198
+    ],
+    "observed": [
+      78,
+      143322.68,
+      273205.0
+    ],
+    "passed": true
+  },
+  {
+    "policy": "ssb",
+    "repeat": 1,
+    "reference": [
+      100,
+      4521,
+      5813
+    ],
+    "observed": [
+      100,
+      4516.31,
+      5804.0
+    ],
+    "passed": true
+  },
+  {
+    "policy": "ssb",
+    "repeat": 2,
+    "reference": [
+      100,
+      4521,
+      5813
+    ],
+    "observed": [
+      100,
+      4516.31,
+      5804.0
+    ],
+    "passed": true
+  },
+  {
+    "policy": "ssb",
+    "repeat": 3,
+    "reference": [
+      100,
+      4521,
+      5813
+    ],
+    "observed": [
+      100,
+      4516.31,
+      5804.0
+    ],
+    "passed": true
+  }
+]

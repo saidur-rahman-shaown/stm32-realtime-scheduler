@@ -1,0 +1,226 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,graphicx,booktabs,cite,url}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes-regular.otf}[
+    BoldFont=texgyretermes-bold.otf,
+    ItalicFont=texgyretermes-italic.otf,
+    BoldItalicFont=texgyretermes-bolditalic.otf]
+  \setmonofont{texgyrecursor-regular.otf}
+\fi
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}}
+\setlength{\textfloatsep}{9pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{9pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{8pt plus 2pt minus 2pt}
+\newcommand{\figsingle}[3]{%
+  \begin{figure}[!t]\centering
+  \includegraphics[width=.95\columnwidth]{#1}
+  \caption{#2}\label{#3}
+  \end{figure}}
+\newcommand{\figwide}[3]{%
+  \begin{figure*}[!t]\centering
+  \includegraphics[width=.65\textwidth]{#1}
+  \caption{#2}\label{#3}
+  \end{figure*}}
+
+\title{Implementation and Experimental Evaluation of Mixed Periodic and Aperiodic Real-Time Scheduling on ARM Cortex-M4}
+\author{\IEEEauthorblockN{Md. Saidur Rahman}
+\IEEEauthorblockA{Type 3 -- Implementation\\CprE 5580: Real-Time Systems\\
+Department of Electrical and Computer Engineering, Iowa State University}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Periodic control and irregular requests compete for processor time in embedded real-time systems. This study implements rate-monotonic periodic scheduling with two aperiodic policies, background execution and a timer-assisted Sporadic Server, on a FreeRTOS-based STM32F446RE. The server preserves partial computation across grants and records budget events for independent offline replay. The evaluation comprises 55 configurations and 550 captures, including 390 successful server audits. At 50\% aperiodic offered load, background completed 100\% of offers within 500~ms, versus 32\% and 40\% for the two reservations. At 85\% periodic utilization, the larger reservation completed 100\% of aperiodic offers and averaged ten periodic deadline misses per run, while background completed 72\% with zero misses. All 500 captures classified as feasible by ideal response-time analysis had zero periodic misses and release drops. Reservation size, replenishment granularity, and the observation horizon shaped the measured trade-offs.
+\end{abstract}
+
+\begin{IEEEkeywords}
+embedded real-time systems, rate-monotonic scheduling, Sporadic Server, FreeRTOS, execution-budget enforcement
+\end{IEEEkeywords}
+
+\section{Introduction}
+Control, sensing, and communication protocols often require regular execution with deadlines. Event-driven operations, such as handling requests or processing irregular inputs, also need prompt service. A low-priority background worker preserves periodic priority and can use spare processor time, but aperiodic work can wait through long periodic busy intervals. A server with a higher priority and an explicit reservation can execute earlier. Its budget must be enforced to limit interference with lower-priority periodic work.
+
+The research question is under what workload conditions reservation-based aperiodic scheduling outperforms background scheduling on a resource-constrained embedded real-time system, and what practical limitations affect its performance. Processor time measured or charged by firmware differs from a nominal task budget. The implementation also introduces timer latency, minimum grant sizes, replenishment granularity, and bounded admission. Hardware observations are therefore needed alongside the scheduling model.
+
+The contributions are a modular implementation of mixed scheduling, timer-assisted execution-budget enforcement and replenishment, independent offline budget verification, external GPIO observation, and a 550-capture comparison under four workload sweeps. The work evaluates established policies on an embedded platform.
+
+\section{Project Objectives and Scope}\label{sec:scope}
+\subsection{System Model}
+The proposal specifies a single STM32 controller with three periodic tasks and one aperiodic stream. A representative use case is a controller that samples sensors and updates outputs at fixed intervals while handling irregular service requests.
+\subsection{Problem Statement, Objectives, and Scope}
+The project tests whether a fixed-priority reservation can improve aperiodic responsiveness while preserving periodic deadlines at schedulable workload points. The objectives are to implement both policies under FreeRTOS, compare their behavior under increasing demand, and observe execution and preemption. The final quantitative analysis uses archived timer and cycle-counter telemetry.
+
+\section{Solution Methodology and Approach}\label{sec:method}
+\subsection{Periodic work and response-time analysis}
+Periodic task \(\tau_i=(C_i,T_i,D_i)\) has nominal computation cost \(C_i\), period \(T_i\), and relative deadline \(D_i\). Releases are synchronous at the epoch and repeat at absolute period offsets, with \(D_i=T_i\). The baseline task set is \((1,10,10)\), \((3,20,20)\), and \((5,50,50)\) in milliseconds. Shorter periods receive higher fixed priorities under rate-monotonic scheduling (RMS). FreeRTOS preempts a running worker when a higher-priority worker becomes ready. Background execution ranks below every periodic worker. With the server enabled, the worker order is \(\tau_1\), server, \(\tau_2\), \(\tau_3\), at priorities 11, 10, 9, and 8. The server period ties \(\tau_1\)'s period and \(\tau_1\) takes precedence.
+
+Periodic utilization is \(U_p=\sum_i C_i/T_i\). For \(n\) independent periodic tasks on an ideal fully preemptive uniprocessor with implicit deadlines, the RMS utilization condition
+\begin{equation}
+U \le n(2^{1/n}-1)
+\label{eq:ll}
+\end{equation}
+is sufficient \cite{liu1973}. A feasible task set can exceed this bound. For constrained deadlines under fixed priorities, independence, and zero blocking, overhead, and release jitter, the critical-instant response-time recurrence is \cite{joseph1986}
+\begin{equation}
+w_i^{(0)}=C_i,\qquad
+w_i^{(k+1)}=C_i+\sum_{j\in hp(i)}
+\left\lceil\frac{w_i^{(k)}}{T_j}\right\rceil C_j.
+\label{eq:rta}
+\end{equation}
+The first fixed point is the ideal response time \(R_i\). A deadline exceedance makes the modeled task infeasible. The ideal server is represented by a periodic-equivalent source of cost \(Q\) and period \(T_s\) at its assigned priority. The baseline ideal periodic bounds are \(1,4,9\)~ms for background and \(1,6,14\)~ms with Server A. These nominal bounds exclude costs and jitter present in the hardware.
+
+\subsection{Aperiodic admission and service}
+Aperiodic jobs have arrival time \(a_j\), nominal cost \(C_a=2\)~ms, and no hard deadline in this experiment. A FIFO provides 64 pending slots, with one separately tracked executing job. At capacity, admission rejects the new offer. With rate \(\lambda\), the nominal offered CPU utilization is \(U_a=\lambda C_a\), with consistent units. Realized offered utilization on an interval of width \(W\) is \(N_{\rm offered}C_a/W\).
+
+For a continuously backlogged worker and feasible periodic demand, the ideal fluid background capacity is \(\max(0,1-U_p)/C_a\) jobs per unit time. A Sporadic Server replenishes a reservation \(Q\) over period \(T_s\), yielding an ideal rate reference \(Q/(T_s C_a)\) \cite{sprunt1989}. At baseline periodic demand, these references are 325, 100, and 125 jobs/s for background, Server A, and Server B. The curves clip those rates at the offered rate. This fluid calculation omits granularity, overhead, arrival phase, carry-in, and starting credit.
+
+The design follows the unit-capacity separation construction of Stanovich et al.~\cite{stanovich2010}. Conceptually, each unit charged at a grant's activation can become available for a new activation only after at least \(T_s\). This separation concerns activation of individual units. A sliding interval of execution can include work from a previously activated grant. Implementation cohorts aggregate equal eligibility times and conservatively delay combined credit when space is limited. The mechanism is a local FreeRTOS adapter informed by the corrected construction.
+
+\subsection{Illustrative Example}
+At the baseline synchronous release, ideal background service first runs Tasks 1, 2, and 3 for 9~ms. A pending 2~ms job can run from 9 to 10~ms, pause for the next Task~1 job, and complete at 12~ms. A fully credited ideal server immediately below Task~1 can finish the same isolated offer at 3~ms. These nominal schedules omit overhead and guard effects.
+
+\section{Implementation Architecture}\label{sec:implementation}
+\figwide{system-architecture.pdf}{Experiment architecture. The TIM2 compare dispatcher delivers absolute-time events. GPIO supports external observation, while deferred UART DMA exports job and audit records for host verification.}{fig:architecture}
+
+The NUCLEO-F446RE uses an Arm Cortex-M4F core with a nominal 180~MHz HSE-bypass PLL clock, derived from the board's 8~MHz ST-LINK clock \cite{stmanual,armm4}. TIM2 counts at 1~MHz and channel 1 supplies compare interrupts for pending events. DWT \texttt{CYCCNT} measures elapsed core cycles. FreeRTOS V10.3.1 supplies fixed-priority dispatch, notifications, and task-switch hooks \cite{freertos}. The experiment uses statically allocated workers and bounded application queues and telemetry buffers. USART2 transmits captured records by DMA at 115200 baud after drain. Deferring telemetry avoids transmission traffic during routine measured execution.
+
+Fig.~\ref{fig:architecture} shows the data path. \texttt{tasks.c} supplies immutable task definitions. \texttt{scheduler\_rms.c} assigns priorities and evaluates the nominal task model. \texttt{periodic\_release.c} delivers scheduled releases and deadlines, and \texttt{tim2\_dispatch.c} arbitrates one compare across event sources. An occupied periodic slot retains its active job when another release is due, and the new release is recorded as dropped. The deadline ledger deduplicates each missed task/job identity. \texttt{aperiodic\_arrival.c} prepares the finite arrival trace before scheduling starts, and \texttt{aperiodic\_queue.c} owns FIFO admission. The background worker takes admitted jobs in order and blocks when idle. \texttt{sporadic\_runtime.c} connects the server worker and timer to the policy and replenishment modules in \texttt{scheduler\_sporadic.c} and \texttt{sporadic\_replenishment.c}.
+
+\figsingle{illustrative-scheduling-waveform.pdf}{Illustrative GPIO waveform with no physical time scale. CH1 and CH3 indicate periodic dispatch, CH2 indicates arrival activity, CH4 indicates server selection, and CH7 brackets computation chunks. The logic-analyzer source file was unavailable.}{fig:wave}
+
+Workers execute a deterministic fixed-iteration integer loop with a volatile sink. Boot calibration uses isolated DWT samples with harness overhead removed, 32 final repetitions and a target mean error below 0.5\% relative to nominal cycles. Configurable interrupt masking is limited to individual calibration samples and restored. A wall-clock delay would advance while a worker was preempted, reducing the computation performed after resumption. Fixed loop iterations preserve the job's workload, and the server retains its current index and accumulator across grant boundaries. Task-switch hooks use GPIO set/reset registers to trace scheduled segments. Fig.~\ref{fig:wave} shows selected signals schematically.
+
+\subsection{Execution grants and enforcement}
+\figwide{server-enforcement-path.pdf}{Server grant path. Eligibility is evaluated against matured credit. The compare and chunk checkpoint permit settlement and subsequent resumption of the same job.}{fig:enforce}
+
+Fig.~\ref{fig:enforce} summarizes the dispatch and settlement path. The server holds available credit and a bounded ordered queue of replenishments. Its grants allocate eligible credit at dispatch, and settlement commits the measured charge. Unused grant credit stays available, while consumed credit returns no earlier than the grant activation plus \(T_s\). When replenishment storage is full, a merge uses the later eligibility time. This preserves capacity and prevents early credit reuse at the price of delayed eligibility.
+
+\begin{table}[!t]
+\centering
+\caption{Server Dispatch and Settlement Pseudocode}
+\label{tab:pseudocode}
+\begin{tabular}{@{}p{.95\columnwidth}@{}}
+\toprule
+At release, replenishment or redispatch, mature eligible cohorts.\\
+If work is pending and available credit meets the minimum, issue a grant \(g\), record activation \(s\), and arm an early compare. Otherwise wait for a notification.\\
+While selected, if no stop is pending and elapsed grant time is below \(g-G\), execute one bounded chunk and save progress.\\
+On preemption, job completion, checkpoint or stop, settle used cycles \(u\). Reject an overrun, otherwise retain unused credit and replenish \(u\) no earlier than \(s+T_s\).\\
+Complete the job or keep the partial state for the next eligible dispatch.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The early-stop guard \(G=32768\) cycles (182.044~\(\mu\)s nominal) provides room for compare quantization, interrupt and critical-section latency, and a final checkpoint before credit would expire. A server grant requires at least \(98304\) cycles (546.133~\(\mu\)s nominal) of available credit. The worker checks the threshold \(g-G\) before each bounded 256-iteration chunk. A short FreeRTOS critical section protects the check and chunk against TIM2/PendSV interleaving; higher-priority TIM5 can still interrupt. The compare requests a generation-tagged stop, and task-context checkpoints close a grant safely. The threshold can defer execution with positive credit, and repeated early stops reduce useful work per reservation. Table~\ref{tab:pseudocode} abstracts the transitions.
+
+Nominal budgets describe the calibrated workload target. Scheduled-in cycles are accumulated from task selection and deselection timestamps. Charged cycles use the server's grant accounting. Sampled chunk cycles bracket integer computation and can include interrupt execution. Differences among these counters quantify measured accounting gaps without isolating pure computational cycles.
+
+\section{Evaluation}\label{sec:evaluation}
+\subsection{Correctness Tests}
+An independent host replay reads timestamped grant, settlement, and replenishment events with job identifiers and checks issuance against available credit. It matches charged cycles and completed IDs against job telemetry, verifies cohort eligibility and unit separation, and checks conservation of available and outstanding credit. This accounting includes any unsettled grant in available credit until commitment. The replay checks late rather than early eligibility when cohorts merge, detects overspending, and compares state with independent cutoff and terminal snapshots.
+
+Earlier audit records saturated capture storage during demanding runs; the final design uses compact eight-byte events and reserves terminal snapshots and cohort records. Loss counters, terminal checks, and an integrity hash support rejection of incomplete records. Host tests cover boundary and negative cases. In a separate debugger-disturbed verification, forcing an in-flight grant to one cycle after a chunk was authorized produced one detected violation. That run parked the worker with CH7 low, zero committed cycles, no refill, and the initial credit intact. It is excluded from quantitative results. All 390 final server runs passed replay, including 110 under expected overload. This validates recorded invariants on the exercised paths. Neither the trace checks nor the injected case establish exhaustive runtime correctness or a formal enforcement-latency bound.
+
+\subsection{Experimental Setup and Procedure}
+\begin{table}[!t]
+\centering
+\caption{Final Configuration Matrix}
+\label{tab:matrix}
+\small
+\begin{tabular}{@{}p{.10\columnwidth}p{.67\columnwidth}r@{}}
+\toprule
+Set & Variation and fixed conditions & Config.\\
+\midrule
+A & 5, 10, 20, 25, 40, 50, 66.7, 80\% offered; 35\% periodic; three policies & 24\\
+B & 35, 50, 70, 85, 105\% periodic; 20\% offered; three policies & 15\\
+C & Deterministic, Poisson, burst; 20\% nominal offered and 35\% periodic; three policies & 9\\
+D & \(Q=1,1.5,2,2.25,2.5,3,4\)~ms at \(T_s=10\)~ms; 20\% offered and 35\% periodic & 7\\
+\midrule
+ & Total & 55\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:matrix} summarizes the matrix. Profiles A and B reserve 2 and 2.5~ms per 10~ms. In set B, cost triplets in milliseconds are \((1,3,5)\), \((2,4,5)\), \((2,6,10)\), \((3,7,10)\), and \((4,9,10)\), with baseline periods and deadlines. In set C, deterministic offers recur every 10~ms, Poisson arrivals use a 10~ms mean interval, and bursts contain four jobs spaced 0.5~ms apart every 40~ms. Each run starts with an empty FIFO and full server credit where applicable. Within each matched point, workload definitions and planned traces are identical across policies.
+
+Each of 55 configurations ran after ten independent hardware resets using Release firmware, with independent SWD readback for every capture. GDB was detached during quantitative measurement. One Windows host built the firmware with Arm GNU GCC, CMake, and Ninja. It used STM32CubeProgrammer over USB ST-LINK for programming, readback, and reset. The host opened the virtual COM port before reset, verified the calibration and arrival records, and collected post-drain telemetry. An eight-channel USB logic analyzer shared board ground and observed the GPIO trace pins. Among 550 final captures, 430 were classified \texttt{complete\_valid} and 120 \texttt{complete\_overload}. No capture was failed or incomplete. The latter classification indicates a completed, verified observation with overload outcomes. The 60 pilot runs and debugger fault-injection cases are excluded. Analysis independently verified all 22,551 files listed in the frozen manifest.
+
+The full measurement is the half-open interval \([0,W)\) relative to the timer epoch. Full windows range from 250~ms to 1~s. The common \([0,250\,\mathrm{ms})\) prefix permits comparisons across unequal windows and preserves startup effects. At cutoff the firmware stops admitting jobs. The bounded drain allows pending and executing work to complete and records unfinished jobs. The offered, rejected, and completed counts in an interval are based on arrival and completion timestamps. The outstanding admitted count includes pending and executing jobs. The three cutoff fractions use offered jobs as the denominator. Completion throughput is completions divided by window duration. Periodic deadline misses count distinct jobs, and dropped releases count offers prevented from creating a periodic job.
+
+Aperiodic response is completion minus actual arrival. Periodic response is completion minus scheduled release, so it includes release displacement. An initial wait is first dispatch minus actual arrival. Per-run mean response and nearest-rank p99 give each reset run equal weight at aggregation. Pooled percentiles describe completed jobs and weight runs by their completion counts. Independent units for statistical inference are runs, with the ten Poisson traces paired by seed. We report two-sided, 95\% Student-\(t\) intervals for mean paired differences; these are marginal, exploratory intervals. Deterministic and burst repeats describe repeatability under fixed traffic. Rejected or unfinished jobs receive no artificial response time. Policy-dependent selection of completed jobs can change reported latency, even with identical offers.
+
+\subsection{Experimental Results}
+\subsubsection{RQ1: Aperiodic Offered Load}
+\figsingle{offered-load-throughput.pdf}{Set A, common 250~ms prefix, ten runs per point. Dotted curves are offered-rate-limited ideal capacity references. The measurements describe transient throughput.}{fig:throughput}
+
+Background could use processor time left by the 35\% periodic workload. Both reservations imposed a lower service ceiling (Fig.~\ref{fig:throughput}). At 50\% offered load over matched 500~ms full windows, background completed every offer at 250 jobs/s. Server A completed 32\% at 80 jobs/s and rejected 16.8\%. Server B completed 40\% at 100 jobs/s and rejected 8.8\%. Both servers had 51.2\% of offers admitted and unfinished at cutoff. Their measured rates were below the ideal 100 and 125 jobs/s. At 80\% offered load over 250~ms, background completed 79\%, while Server A completed 20\% and Server B 25\%. Initial credit and startup alignment affect the short-window throughput.
+
+\subsubsection{RQ2: Periodic Utilization}
+\figwide{periodic-deadlines-and-drops.pdf}{Set B periodic deadline misses and separately recorded release drops. Ten runs per point, with 1~s release windows and the subsequent drain ledger.}{fig:deadlines}
+
+At 70\% periodic utilization, background and Server B both completed 100\% of aperiodic offers in the 1~s window, with mean responses of 17.757 and 5.529~ms. At 85\%, background completed 72\% at a mean of 174.114~ms with zero periodic misses. Server B completed 100\% at 6.529~ms and averaged ten periodic misses and ten release drops. Server A completed 78\% and also averaged ten misses and ten drops. At 105\% nominal periodic utilization, mean periodic misses were 10, 32, and 35 for background, A, and B. Release-drop counts recorded separately had the same values (Fig.~\ref{fig:deadlines}). The server's higher priority can divert service from lower-priority periodic jobs. Once releases drop, the aperiodic completion rate reflects that reduction in periodic demand.
+
+\subsubsection{RQ3: Arrival Burstiness}
+\figwide{arrival-model-comparison.pdf}{Set C common 250~ms prefix with ten runs per policy and arrival model. Poisson whiskers are marginal 95\% intervals over independent run means.}{fig:arrivals}
+
+In the common 250~ms prefix, changing deterministic traffic to bursts increased mean response from 5.842 to 10.772~ms for background and from 3.517 to 17.207~ms for Server B. Their completion fractions fell from 100\% to 92.86\% and 89.29\%, respectively (Fig.~\ref{fig:arrivals}). Concentrated arrivals can outpace eligible credit during a burst, while the prefix's cutoff phase also affects offered and completed counts.
+
+In the full 500~ms Poisson windows, mean completion ratios were 99.04\% for background, 77.46\% for A, and 88.93\% for B. Across the ten seed-paired mean responses, A exceeded background by 60.054~ms (95\% interval 37.622 to 82.487~ms), and B exceeded it by 28.300~ms (10.637 to 45.964~ms). The paired completion differences were \(-21.579\) and \(-10.114\) percentage points. Each response difference depends on the policy's own completed cohort.
+
+\subsubsection{RQ4: Reservation Size}
+\figwide{reservation-sensitivity.pdf}{Set D, 1~s measurement windows with ten runs per reservation and a 10~ms server period. Response uses completed jobs within the window.}{fig:reservation}
+
+At 22.5\% and 25\% reservation, the 1~s in-window completion fraction rose from 90\% to 100\%, response fell from 55.954 to 4.516~ms, and grants per final completion fell from 4.46 to 1.00 (Fig.~\ref{fig:reservation}). The 25\% point is the first tested reservation completing all offers in the window. At 20\% reservation, equal to the nominal offered utilization, 78\% completed before cutoff and 22 more jobs per run completed in drain. At 10\%, the server completed 33\% before cutoff, then finished 33 more per run and left 31 unfinished. Completion near a budget boundary depends on the work that fits in an eligible grant and on when the remaining fragments mature.
+
+\subsubsection{RQ5: Theory and Observed Periodic Response}
+\figsingle{ideal-and-observed-response.pdf}{Observed maximum scheduled-release response against the ideal recurrence, for each task and feasible configuration. The 500 runs contribute window and drain completions.}{fig:rta}
+
+All 500 ideally schedulable captures had zero periodic misses or release drops. The other 50 accounted for all 970 deadline misses and 970 separately counted release drops. There were no capture-status exceptions. Agreement at the deadline level coexists with differences between nominal and measured response (Fig.~\ref{fig:rta}).
+
+The largest excess was 8.143~ms for Task~3 under background scheduling at 70\% periodic utilization. Its nominal bound is 20~ms. In capture 311, Task~3 job 9 was released 13~\(\mu\)s after its scheduled timestamp, first dispatched 8.052~ms after scheduled release, and finished 28.143~ms after scheduled release. The job was dispatched three times with two preemptions and accumulated 1,809,131 scheduled-in cycles, about 10.051~ms at the nominal clock. It met its 50~ms deadline. Equation~\ref{eq:rta} converges at the 20~ms release boundary for this task set. A small positive perturbation can keep Task~3 active across that boundary, introducing another nominal 2~ms Task~1 job and 6~ms Task~2 job. This is consistent with the size of the excess. The records do not establish the precise causal contribution of execution cost, kernel or interrupt overhead, and release displacement.
+
+\subsubsection{RQ6: Enforcement Costs and Observation Effects}
+\figsingle{embedded-resource-occupancy.pdf}{Peak occupancy over 550 captures including drain. Replenishment and audit records apply to the 390 server runs. FIFO saturation caused intentional drop-new admission.}{fig:resources}
+
+At 22.5\% reservation, runs averaged 328 budget suspensions, compared with zero at 25\%. Charge outside chunk samples represented 10.57\% and 7.13\% of charged cycles. Scheduled-in cycles outside charging represented 4.57\% and 1.24\% of scheduled-in cycles. These counter differences combine several overhead sources. Across audited captures, the maximum recorded alarm-to-stop interval was 4,860 cycles (27.0~\(\mu\)s nominal), the largest chunk sample was 2,842 cycles, and the largest alarm lateness was 29~\(\mu\)s. No replenishment merges were observed.
+
+Fig.~\ref{fig:resources} shows peaks of 167/1,000 arrivals, 270/448 job metrics, 1,526/3,072 audit events, 5/16 replenishment entries, and 64/64 FIFO slots. The minimum free heap was 31,616 bytes, and the smallest observed stack margin was 108 words. FIFO saturation led to admission rejection without capture overflow. At 80\% offered load, Server A averaged 104.146~ms among in-window completions, compared with 424.475~ms when 64 additional drain completions per run were included. The cutoff excludes slower work from the shorter view. Exact pure computational utilization cannot be recovered from the frozen telemetry.
+
+\subsection{Discussion and Limitations}
+The experiments show where background's access to spare capacity was useful and where prioritized service reduced latency. Background was effective when periodic demand left enough processor time, including the tested Poisson traffic and high aperiodic offered-load points. A reservation protected aperiodic service under periodic pressure, but that interference must be included when protecting periodic deadlines. A larger reservation can reduce fragmentation and improve service near a workload boundary. Burst and stochastic traffic can deplete usable credit even when regularly spaced arrivals at the same nominal rate complete promptly.
+
+The evidence comes from one microcontroller board and one periodic task structure with varied costs. Calibration is empirical and the timer conversion assumes the nominal HSE-based clock. Finite windows start with empty queues and initial credit, making results sensitive to both the start and cutoff. Ten Poisson seeds limit inference about the tails. Drop-new admission and incomplete work select the jobs included in latency summaries. Timer delivery, context switching, the enforcement guard, and instrumentation affect measured execution. The available counters cannot isolate pure computation or prove an implementation-level maximum enforcement latency. Longer matched windows with different initial conditions would be needed to characterize sustained service.
+
+\section{Conclusions}
+Background completed 100\% of offers at 50\% nominal aperiodic load, while the two reservations completed 32\% and 40\% within the same window. At 85\% periodic load, the larger server delivered full aperiodic completion but averaged ten periodic deadline misses and ten drops. At baseline periodic load, raising the reservation from 22.5\% to 25\% moved completion from 90\% to 100\% and reduced fragmentation. Ideal response-time analysis correctly classified deadline outcomes for the tested points, with measurable gaps in actual response durations.
+
+Policy choice depends on spare periodic capacity, tolerable aperiodic delay, and a reservation whose interference and eligible credit fit the workload. Admission control determines which backlog the bounded system retains. Future work includes longer matched measurements, more stochastic seeds, more task-set structures, formal enforcement-latency analysis, adaptive reservations, and refined eligibility and replenishment handling.
+
+\begin{table}[!t]
+\centering
+\caption{Self-Assessment of Project Completion}
+\small
+\begin{tabular}{@{}p{.35\columnwidth}p{.29\columnwidth}l@{}}
+\toprule
+Learning objective & Status & Evidence\\
+\midrule
+Goal, scope, requirements & Fully completed & Sec.~\ref{sec:scope}, p.~\pageref{sec:scope}\\
+Algorithms and solution & Fully completed & Sec.~\ref{sec:method}, p.~\pageref{sec:method}\\
+Implementation details & Fully completed & Sec.~\ref{sec:implementation}, p.~\pageref{sec:implementation}\\
+Testing and evaluation & Mostly completed & Sec.~\ref{sec:evaluation}, p.~\pageref{sec:evaluation}\\
+Overall project & Mostly successful & Sec.~\ref{sec:evaluation}, p.~\pageref{sec:evaluation}\\
+\bottomrule
+\end{tabular}
+\end{table}
+The implementation and hardware comparison objectives were met. The external timing trace remains illustrative because the original logic-analyzer source was unavailable.
+
+\section*{Code and Data Availability}
+The firmware, host verification tools, analysis scripts, and release dataset manifests are available from the project repository at
+\url{https://github.com/saidur-rahman-shaown/stm32-realtime-scheduler}.
+The final and pilot captures are distributed as separate versioned release archives. The public copies retain measurement records and document redaction of local workstation and probe identifiers.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

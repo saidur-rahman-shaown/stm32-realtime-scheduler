@@ -1,0 +1,26 @@
+py : .....
+At line:2 char:28
++ ... se8/pilot'; py -3 -B tests/phase8_host/test_phase8.py *> "$d/runner-t ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (.....:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+----------------------------------------------------------------------
+Ran 5 tests in 0.630s
+
+OK
+Test project LOCAL/AppData/Local/Temp/stm32-phase7-native-d6356307-4bd5-48ec-b41f-2c8f9c7fda8a/host-build
+    Start 1: sporadic_policy
+1/5 Test #1: sporadic_policy ..................   Passed    0.24 sec
+    Start 2: sporadic_runtime_overflow
+2/5 Test #2: sporadic_runtime_overflow ........   Passed    0.06 sec
+    Start 3: sporadic_runtime
+3/5 Test #3: sporadic_runtime .................   Passed    0.07 sec
+    Start 4: sporadic_runtime_overrun
+4/5 Test #4: sporadic_runtime_overrun .........   Passed    0.01 sec
+    Start 5: sporadic_audit
+5/5 Test #5: sporadic_audit ...................   Passed    0.29 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   0.95 sec

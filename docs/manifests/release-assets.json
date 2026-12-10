@@ -1,0 +1,29 @@
+{
+  "final": {
+    "filename": "stm32-phase8-final-v1.0.0.zip",
+    "bytes": 40269585,
+    "sha256": "f4e65f41d8a76698680f58c967ef5927cd9bcbef1849304ffe86e0ea3c3152cd",
+    "published_files": 10155,
+    "excluded_files": 12397,
+    "redacted_files": 3247,
+    "raw_telemetry_files": 551
+  },
+  "pilot": {
+    "filename": "stm32-phase8-pilot-v1.0.0.zip",
+    "bytes": 6028257,
+    "sha256": "25f9296fb565ee8e3fdc93ff0581c9ddff71166e43c7cba24e8c378167f20570",
+    "published_files": 1345,
+    "excluded_files": 3931,
+    "redacted_files": 466,
+    "raw_telemetry_files": 61
+  },
+  "earlier": {
+    "filename": "stm32-earlier-results-v1.0.0.zip",
+    "bytes": 5117099,
+    "sha256": "42880ae4bdcf6a176bd8ab9dda282b3c9ca758928d979fd49977e64b97bfdccc",
+    "published_files": 955,
+    "excluded_files": 4,
+    "redacted_files": 247,
+    "raw_telemetry_files": 62
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "planned": 550,
+  "attempted": 550,
+  "outcomes": {
+    "complete_valid": 430,
+    "complete_overload": 120
+  },
+  "started_unix_s": 1796847788.7480361,
+  "ended_unix_s": 1796851890.371401,
+  "capture_campaign_elapsed_s": 4101.6233649253845,
+  "sealed_at": "2026-12-09T15:32:45.146228-06:00",
+  "restoration_log": "default-restored/final-running-state.log"
+}

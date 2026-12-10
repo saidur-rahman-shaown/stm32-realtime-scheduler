@@ -1,0 +1,15 @@
+{
+  "verified_files": 22551,
+  "captures": 550,
+  "valid": 430,
+  "expected_overload": 120,
+  "server_audits_replayed": 390,
+  "schedulable": 500,
+  "schedulable_misses": 0,
+  "schedulable_drops": 0,
+  "otherwise_misses": 970,
+  "otherwise_drops": 970,
+  "failed_or_incomplete": 0,
+  "pilot_result_files": 60,
+  "discrepancies": []
+}
