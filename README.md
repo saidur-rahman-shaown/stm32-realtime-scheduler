@@ -37,4 +37,4 @@ The experiments use finite windows with empty queues and full starting server cr
 
 ## Citation and licensing
 
-Cite Md. Saidur Rahman, *Implementation and Experimental Evaluation of Mixed Periodic and Aperiodic Real-Time Scheduling on ARM Cortex-M4*, and identify the source revision and dataset version. [Citation metadata](CITATION.cff) · [Licensing](docs/licensing.md)
+Cite Md. Saidur Rahman, *Implementation and Experimental Evaluation of Mixed Periodic and Aperiodic Real-Time Scheduling on ARM Cortex-M4*, and identify the source revision and dataset version. Original firmware and software are Apache 2.0. Original datasets, documentation, the report, and figures are CC BY 4.0. Third-party notices and terms remain in effect. [Citation metadata](CITATION.cff) · [License scope](docs/licensing.md)

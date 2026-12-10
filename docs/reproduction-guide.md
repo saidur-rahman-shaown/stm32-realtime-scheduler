@@ -4,7 +4,7 @@ Run commands from the repository root. The verified platform is Windows. The tes
 
 ## A. Analysis without hardware
 
-Install Python 3.13 and use a virtual environment. Download all three ZIP assets from the v1.0.0 release when published. The final and pilot archives are sufficient for Phase 9 analysis. Files unpack into their original results paths, with the two campaigns distinct.
+Install Python 3.13 and use a virtual environment. Download all three ZIP assets from the v1.0.0 release. The final and pilot archives are sufficient for Phase 9 analysis. Files unpack into their original results paths, with the two campaigns distinct.
 
 ~~~powershell
 py -3 -m venv .venv
